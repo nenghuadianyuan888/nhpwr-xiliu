@@ -112,5 +112,48 @@
    "description": "$desc"
   },
   "cooldown_days": 7
+ },
+ {
+  "name": "ellysdirectory.com (auto)",
+  "type": "token",
+  "page": "https://ellysdirectory.com/account/submit-link",
+  "post": "https://ellysdirectory.com/account/submit-link",
+  "fields": {
+   "email": "$email",
+   "title": "$title",
+   "url": "$url"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2026-12-31"
+ },
+ {
+  "name": "gainweb.org (auto)",
+  "type": "token",
+  "page": "https://gainweb.org/submit.php",
+  "post": "https://gainweb.org/submit.php",
+  "fields": {
+   "TITLE": "$title",
+   "URL": "$url",
+   "OWNER_NAME": "",
+   "OWNER_EMAIL": "$email",
+   "META_KEYWORDS": "",
+   "META_DESCRIPTION_limit": "$desc",
+   "ADDRESS": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone, Jinan, Shandong, China",
+   "CITY": "Jinan",
+   "STATE": "Shandong",
+   "ZIP": "250101",
+   "PHONE_NUMBER": "+86-531-68684888",
+   "COUNTRY": "CN",
+   "ADD_LINK_TITLE[]": "",
+   "ADD_LINK_URL[]": "",
+   "DESCRIPTION": "$desc",
+   "META_DESCRIPTION": "$desc",
+   "CATEGORY_ID": "18",
+   "ADD_CATEGORY_ID[]": "18"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2026-12-31"
  }
 ]

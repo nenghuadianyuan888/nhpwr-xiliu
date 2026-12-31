@@ -259,6 +259,143 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "http://kawakaa.info/"
+  },
+  "link1directory.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "hamsterdirectory.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "247webdirectory.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.247webdirectory.com/submit"
+  },
+  "fivestarsautopawn.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 521: <none>"
+  },
+  "callyourcountry.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://callyourcountry.com/"
+  },
+  "magpiedirectory.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://magpiedirectory.com/"
+  },
+  "hawkdirectory.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 444: "
+  },
+  "faviconstyle.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://faviconstyle.com/user/login"
+  },
+  "fat64.net": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://fat64.net/submit.php"
+  },
+  "ellysdirectory.com": {
+   "date": "2026-12-31",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://ellysdirectory.com/account/submit-link",
+   "home": "https://ellysdirectory.com/",
+   "type": "token"
+  },
+  "erskinedesign.eu": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "gainweb.org": {
+   "date": "2026-12-31",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://gainweb.org/submit.php",
+   "home": "https://gainweb.org/",
+   "type": "token"
+  },
+  "canadawebdir.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.canadawebdir.com/submit.php"
+  },
+  "24directory.com.ar": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "anirbans.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "fivestarscenter.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fivestarscenter.com/"
+  },
+  "gcast.info": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "zopso.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.zopso.com/"
+  },
+  "linkspurt.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.citiesforcitizenship.com/"
+  },
+  "propellerdir.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.propellerdir.com/submit"
+  },
+  "dn2i.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "mydannyseo.com": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "webdirectory.co.in": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error timed out>"
+  },
+  "drtest.net": {
+   "date": "2026-12-31",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.qfind.net/?_inv"
   }
  }
 }

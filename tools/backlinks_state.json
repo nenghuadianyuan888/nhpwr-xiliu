@@ -12,7 +12,7 @@
   "fails": 0
  },
  "Zearches": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -20,8 +20,8 @@
    "status": "error"
   },
   "ok_count": 0,
-  "try_count": 1,
-  "fails": 1
+  "try_count": 2,
+  "fails": 2
  },
  "Jayde (Free listing)": {
   "last_date": "2027-01-01",
@@ -48,7 +48,7 @@
   "fails": 0
  },
  "morefunz.com (auto)": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -56,15 +56,39 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 1,
-  "fails": 1
+  "try_count": 2,
+  "fails": 2
  },
  "ChipJourney": {
-  "last_date": "2027-01-01",
+  "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
    "code": 200,
    "final": "https://chipjourney.com/directory/submit/",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "ellysdirectory.com (auto)": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://ellysdirectory.com/account/submit-link",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "gainweb.org (auto)": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://gainweb.org/submit.php",
    "status": null
   },
   "ok_count": 0,
