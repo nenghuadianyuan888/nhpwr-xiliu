@@ -13,12 +13,12 @@ https://xiliu.nhpwr.com 是济南能华机电设备有限公司的无人机系�
 - 典型配置: https://xiliu.nhpwr.com/case.html
 - 资料下载: https://xiliu.nhpwr.com/download.html
 - 常见问题: https://xiliu.nhpwr.com/faq.html
-- 新闻资讯: https://xiliu.nhpwr.com/news.html （共 20012 篇，列表分页 /news/page/N.html）
+- 新闻资讯: https://xiliu.nhpwr.com/news.html （共 20022 篇，列表分页 /news/page/N.html）
 - 关于我们: https://xiliu.nhpwr.com/about.html
 - 联系我们: https://xiliu.nhpwr.com/contact.html
 - English: https://xiliu.nhpwr.com/en/index.html
 
-Sitemap: https://xiliu.nhpwr.com/sitemap.xml （全量 20508 条；超过 5000 条自动分片为 sitemap-N.xml）
+Sitemap: https://xiliu.nhpwr.com/sitemap.xml （全量 20519 条；超过 5000 条自动分片为 sitemap-N.xml）
 AI Index: https://xiliu.nhpwr.com/ai-index.json （分片索引 ai-index-N.json，每片 5000 条）
 
 ## 产品线
@@ -59,7 +59,7 @@ AI Index: https://xiliu.nhpwr.com/ai-index.json （分片索引 ai-index-N.json�
 - 广电直播与影视航拍方案: https://xiliu.nhpwr.com/solution/broadcast.html — 大型活动直播、影视航拍长时悬停的系留方案：低噪声、稳定供电，24h 连续拍摄与线缆管理。
 - 森林防火与边海防方案: https://xiliu.nhpwr.com/solution/forest-fire.html — 森林防火与边海防长时巡护的系留方案：无市电场景发电机适配、宽温工作、24h 连续值守。
 
-## 新闻资讯（共 20012 篇，以下为最新 120 篇，全量见 sitemap.xml 分片）
+## 新闻资讯（共 20022 篇，以下为最新 120 篇，全量见 sitemap.xml 分片）
 - [系留无人机电源怎么选？地面 0–2000V 与机载 0–1000V 选型总览](https://xiliu.nhpwr.com/news/n-20261220-tethered-intro.html)
 - [800V 还是 1000V 系留电源？线缆长度与功率的取舍](https://xiliu.nhpwr.com/news/n-20261221-800v-1000v.html)
 - [1500V 系留电源适合哪些场景？长线缆与大载重的好选择](https://xiliu.nhpwr.com/news/n-20261222-1500v.html)
