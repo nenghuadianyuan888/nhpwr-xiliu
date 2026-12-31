@@ -28,6 +28,14 @@ SEEDS = [
     "https://www.directorycritic.com/free-directory-list.html?sort=points&pg=4",
     "https://launchdirectories.com/free-web-directories",
     "https://blog.ekaasha.com/directory-submission-sites/",
+    "https://wheretosubmit.org/guides/directory-submission-sites",
+    "https://theguidex.com/insights/directory-submission-sites",
+    "https://wheretosubmit.org/c/free",
+    "https://www.directorycritic.com/business-directory-list.html",
+    "https://www.directorycritic.com/shopping-directory-list.html",
+    "https://www.directorycritic.com/seo-directory-list.html",
+    "https://www.directorycritic.com/deep-links-directory-list.html",
+    "https://www.rgbwebtech.com/seo-checklist/tag/list-of-free-directory-submission-sites-for-seo",
 ]
 SEED_LIMIT = 120          # 每个种子页最多取多少外链候选
 SKIP_HOST_RE = re.compile(
@@ -381,12 +389,9 @@ def main():
         workers = int(sys.argv[sys.argv.index("--workers") + 1])
     if "--no-seeds" in sys.argv:
         seeds = []
-    i = 0
-    while "--seed" in sys.argv[i:]:
-        i = sys.argv[i:].index("--seed") + i
-        if i + 1 < len(sys.argv):
+    for i, a in enumerate(sys.argv):
+        if a == "--seed" and i + 1 < len(sys.argv):
             seeds.append(sys.argv[i + 1])
-        break
 
     queue = load("backlinks.json", [])
     disc = load("backlinks_discovered.json", {"probed": {}})
