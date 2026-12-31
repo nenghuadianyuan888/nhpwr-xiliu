@@ -1,0 +1,60 @@
+# 济南能华机电设备有限公司 · 系留电源
+
+> 济南能华机电设备有限公司专注无人机系留电源研发制造，地面系留电源 DC 0–2000V（800V/1000V/1500V/2000V）、机载系留电源 DC 0–1000V，功率 3–60kW，配套系留线缆与选型支持。
+
+## 站点定位
+https://xiliu.nhpwr.com 是济南能华机电设备有限公司的无人机系留电源产品与技术站：地面系留电源输出 DC 0–2000V（800V/1000V/1500V/2000V，5–60kW），机载系留电源适配 DC 200–2000V 输入、输出 DC 0–1000V（48–1000V，3–40kW），覆盖应急照明、通信中继、消防救援、安防值守、电力巡检、石化管道、广电直播、森林防火等解决方案与选型技术文章。
+
+## 主要栏目
+- 产品中心: https://xiliu.nhpwr.com/product.html
+- 解决方案: https://xiliu.nhpwr.com/solution.html
+- 应用行业: https://xiliu.nhpwr.com/industry.html
+- 技术文章: https://xiliu.nhpwr.com/tech.html
+- 典型配置: https://xiliu.nhpwr.com/case.html
+- 资料下载: https://xiliu.nhpwr.com/download.html
+- 常见问题: https://xiliu.nhpwr.com/faq.html
+- 新闻资讯: https://xiliu.nhpwr.com/news.html
+- 关于我们: https://xiliu.nhpwr.com/about.html
+- 联系我们: https://xiliu.nhpwr.com/contact.html
+- English: https://xiliu.nhpwr.com/en/index.html
+
+## 产品线
+- 800V地面系留电源: https://xiliu.nhpwr.com/product/tg800.html — 面向 3–18kg 级中小型系留平台，AC220V/380V 输入，输出 DC 0–800V 连续可调，配 NH-TA48/TA60 机载电源。
+- 1000V地面系留电源: https://xiliu.nhpwr.com/product/tg1000.html — 当前系留无人机的主力档位：DC 0–1000V 可调、10–30kW，适配 8–40kg 级平台，配套 NH-TA60/TA72/TA96 机载电源。
+- 1500V地面系留电源: https://xiliu.nhpwr.com/product/tg1500.html — 面向长线缆、大载重与高海拔作业：DC 0–1500V 可调、20–40kW，配套 NH-TA72/TA96/TA300/TA400 机载电源。
+- 2000V宽范围系留电源: https://xiliu.nhpwr.com/product/tg2000.html — 最宽输出范围：DC 0–2000V 可调、30–60kW，支持并机扩容，配套 NH-TA800/TA1000 机载电源与高压电推进平台。
+- 机载低压系留电源: https://xiliu.nhpwr.com/product/ta-lv.html — 把系留线缆送来的高压直流降压到无人机电池总线电压（48V/60V/72V/96V），覆盖 14S–24S 电池串数，3–20kW。
+- 机载中高压系留电源: https://xiliu.nhpwr.com/product/ta-hv.html — 输出 DC 0–300V 至 DC 0–1000V 可调，20–40kW，面向任务负载供电、中压电推进与高压电推进平台。
+- 800V 5kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg800-5k.html — 800V 档 5kW 地面系留电源，输出 DC 0–800V 连续可调，AC 220V±15% 单相 输入，配套 NH-TA48-3K 机载电源，适用于3–6kg 级小型系留无人机、单兵照明与监控。
+- 800V 10kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg800-10k.html — 800V 档 10kW 地面系留电源，输出 DC 0–800V 连续可调，AC 220V/380V 单相或三相 输入，配套 NH-TA48-3K、NH-TA60-10K 机载电源，适用于6–12kg 级系留无人机、应急照明与安防值守。
+- 800V 15kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg800-15k.html — 800V 档 15kW 地面系留电源，输出 DC 0–800V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA60-10K 机载电源，适用于10–18kg 级系留无人机、照明与镜头载荷。
+- 1000V 10kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1000-10k.html — 1000V 档 10kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 220V/380V 单相或三相 输入，配套 NH-TA60-10K 机载电源，适用于8–15kg 级系留无人机（M350、FlyCart 30 级）。
+- 1000V 20kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1000-20k.html — 1000V 档 20kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA60-10K、NH-TA72-15K、NH-TA96-20K 机载电源，适用于15–30kg 级系留无人机（FlyCart 100 级）。
+- 1000V 30kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1000-30k.html — 1000V 档 30kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA72-15K、NH-TA96-20K、NH-TA400-30K 机载电源，适用于25–40kg 级大载重系留平台。
+- 1500V 20kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1500-20k.html — 1500V 档 20kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA72-15K、NH-TA96-20K、NH-TA300-20K 机载电源，适用于15–30kg 级平台、长线缆与更高飞行高度。
+- 1500V 30kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1500-30k.html — 1500V 档 30kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA96-20K、NH-TA300-20K、NH-TA400-30K 机载电源，适用于25–40kg 级平台、通信中继与消防。
+- 1500V 40kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg1500-40k.html — 1500V 档 40kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA400-30K、NH-TA800-30K 机载电源，适用于40kg 级以上大载重平台。
+- 2000V 30kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg2000-30k.html — 2000V 档 30kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA800-30K、NH-TA1000-40K 机载电源，适用于长线缆 / 高海拔、大功率任务载荷。
+- 2000V 40kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg2000-40k.html — 2000V 档 40kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA800-30K、NH-TA1000-40K 机载电源，适用于大载重物流与消防系留平台。
+- 2000V 60kW 地面系留电源: https://xiliu.nhpwr.com/product/nh-tg2000-60k.html — 2000V 档 60kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线（并机柜 2×30kW） 输入，配套 NH-TA1000-40K 机载电源，适用于60kW 级并机扩容、双机冗余平台。
+- 1000V转48V 3kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta48-3k.html — 机载系留电源，输入 DC 200–1000V，输出 DC 0–60V（48V / 14S 档（可调 0–60V）），3kW，≈1.0kg，配套 NH-TG800-5K 地面电源，用于3–6kg 级小型系留机、照明 / 监控载荷。
+- 1000V转60V 10kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta60-10k.html — 机载系留电源，输入 DC 600–1000V，输出 DC 44–60V（14S–16S 电池总线），10kW，≈3.0kg，配套 NH-TG800-10K、NH-TG1000-10K、NH-TG1000-20K 地面电源，用于8–15kg 级系留机（M350、FlyCart 30 级）。
+- 1500V转72V 15kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta72-15k.html — 机载系留电源，输入 DC 800–1500V，输出 DC 60–75V（18S–20S 电池总线），15kW，≈4.5kg，配套 NH-TG1000-20K、NH-TG1500-20K 地面电源，用于15–25kg 级系留机。
+- 1500V转96V 20kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta96-20k.html — 机载系留电源，输入 DC 800–1500V，输出 DC 0–100V（24S 级高串电池总线），20kW，≈6.0kg，配套 NH-TG1000-30K、NH-TG1500-30K 地面电源，用于25–35kg 级大载重平台。
+- 1500V转300V 20kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta300-20k.html — 机载系留电源，输入 DC 1000–1500V，输出 DC 0–300V 可调（300V 中压任务负载供电），20kW，≈6.5kg，配套 NH-TG1500-20K、NH-TG1500-30K 地面电源，用于任务载荷供电、电推进辅助电源。
+- 1500V转400V 30kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta400-30k.html — 机载系留电源，输入 DC 1000–1500V，输出 DC 0–400V 可调（400V 中压电推进供电），30kW，≈9.0kg，配套 NH-TG1500-30K、NH-TG1500-40K 地面电源，用于大载重 / 电推进平台。
+- 2000V转800V 30kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta800-30k.html — 机载系留电源，输入 DC 1500–2000V，输出 DC 0–800V 可调（800V 高压电推进供电），30kW，≈9.5kg，配套 NH-TG2000-30K、NH-TG2000-40K 地面电源，用于高压电推进 / eVTOL 平台。
+- 2000V转1000V 40kW 机载系留电源: https://xiliu.nhpwr.com/product/nh-ta1000-40k.html — 机载系留电源，输入 DC 1500–2000V，输出 DC 0–1000V 可调（1000V 高压供电），40kW，≈12.0kg，配套 NH-TG2000-40K、NH-TG2000-60K 地面电源，用于40kW 级高压平台。
+
+## 解决方案
+- 应急照明系留供电方案: https://xiliu.nhpwr.com/solution/emergency-lighting.html — 夜间救援不再受电池限制：地面电源 + 机载电源 + 系留线缆 + 照明载荷整套配置，24h 不间断高空照明。
+- 通信中继系留供电方案: https://xiliu.nhpwr.com/solution/communication-relay.html — 系留无人机挂载通信基站或中继设备，地面持续供电实现 24h 应急通信保障，附基站功耗匹配与供电配置。
+- 消防与高层灭火供电方案: https://xiliu.nhpwr.com/solution/firefighting.html — 高层建筑消防系留无人机供电配置：大载重平台、长时悬停、系留水带或灭火弹载荷，地面电源 40–60kW 选型与安全保护。
+- 公安安防与大型活动供电方案: https://xiliu.nhpwr.com/solution/security.html — 大型活动安保、卡口监控、边海防值守的 7×24 长时值守方案，支持双机冗余与快速部署。
+- 电力巡检系留供电方案: https://xiliu.nhpwr.com/solution/power-inspection.html — 输电线路夜间巡检与变电站应急监控的系留方案：宽温工作、长时悬停，附线缆长度与安全距离建议。
+- 石油化工与管道巡检方案: https://xiliu.nhpwr.com/solution/petrochemical.html — 石化厂区与油气管道长时监控的系留方案：远距离供电、连续值守配置与防爆区域使用边界说明。
+- 广电直播与影视航拍方案: https://xiliu.nhpwr.com/solution/broadcast.html — 大型活动直播、影视航拍长时悬停的系留方案：低噪声、稳定供电，24h 连续拍摄与线缆管理。
+- 森林防火与边海防方案: https://xiliu.nhpwr.com/solution/forest-fire.html — 森林防火与边海防长时巡护的系留方案：无市电场景发电机适配、宽温工作、24h 连续值守。
+
+## 联系方式
+电话 0531-68684888；手机/微信 18766446695；WhatsApp +8618766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场1号楼1506。

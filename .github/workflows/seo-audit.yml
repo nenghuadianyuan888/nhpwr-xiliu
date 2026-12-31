@@ -1,0 +1,17 @@
+name: seo-geo-audit
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", "tools/**", "*.py", ".github/workflows/seo-audit.yml"]
+  schedule:
+    - cron: "10 2 * * 1"   # 每周一 10:10 Asia/Shanghai
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: SEO / GEO / AI index audit
+        run: python3 tools/seo_audit.py

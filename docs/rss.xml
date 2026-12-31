@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>济南能华机电设备有限公司 · 系留电源</title><link>https://xiliu.nhpwr.com</link>
+<description>济南能华机电设备有限公司专注无人机系留电源研发制造，地面系留电源 DC 0–2000V（800V/1000V/1500V/2000V）、机载系留电源 DC 0–1000V，功率 3–60kW，配套系留线缆与选型支持。</description><item><title>系留无人机电源怎么选？地面 0–2000V 与机载 0–1000V 选型总览</title><link>https://xiliu.nhpwr.com/news/n-20261220-tethered-intro.html</link>
+<pubDate>2026-12-20</pubDate><description>按功率、电压与机载输出三个维度，给出系留供电系统的完整选型路径。</description></item><item><title>800V 还是 1000V 系留电源？线缆长度与功率的取舍</title><link>https://xiliu.nhpwr.com/news/n-20261221-800v-1000v.html</link>
+<pubDate>2026-12-21</pubDate><description>对比 800V 与 1000V 两档的电流、压降与适用场景，给出选择建议。</description></item><item><title>1500V 系留电源适合哪些场景？长线缆与大载重的好选择</title><link>https://xiliu.nhpwr.com/news/n-20261222-1500v.html</link>
+<pubDate>2026-12-22</pubDate><description>说明 1500V 档的电流优势与适用平台，以及线缆与连接器的要求。</description></item><item><title>2000V 宽范围系留电源：200m 以上长线缆的解法</title><link>https://xiliu.nhpwr.com/news/n-20261223-2000v.html</link>
+<pubDate>2026-12-23</pubDate><description>介绍 2000V 档的产品形态、并机扩容与高压安全设计。</description></item><item><title>机载系留电源输出档位怎么选？48V 到 1000V 一张表看懂</title><link>https://xiliu.nhpwr.com/news/n-20261224-airborne.html</link>
+<pubDate>2026-12-24</pubDate><description>按电池串数与平台母线两种场景，整理机载电源输出档位选择。</description></item><item><title>系留线缆压降计算：一条公式搞定线径与电压档选择</title><link>https://xiliu.nhpwr.com/news/n-20261225-voltage-drop.html</link>
+<pubDate>2026-12-25</pubDate><description>给出压降与线损公式，并用 20kW/1000V 算例说明。</description></item><item><title>系留电源断电与断缆怎么办？保护逻辑一次讲清</title><link>https://xiliu.nhpwr.com/news/n-20261226-protection.html</link>
+<pubDate>2026-12-26</pubDate><description>说明地面电源与机载电源的保护动作与应急降落逻辑。</description></item><item><title>大载重平台系留供电怎么配？以 30kg 级平台为例</title><link>https://xiliu.nhpwr.com/news/n-20261227-flycart.html</link>
+<pubDate>2026-12-27</pubDate><description>以 30kg 级多旋翼平台为例，给出地面电源、机载电源与线缆的配置建议。</description></item><item><title>无市电场景系留无人机怎么供电？发电机选型与注意事项</title><link>https://xiliu.nhpwr.com/news/n-20261228-generator.html</link>
+<pubDate>2026-12-28</pubDate><description>讲清发电机容量、变频发电机选择与输入侧的注意事项。</description></item><item><title>应急照明系留无人机供电方案：从电池 30 分钟到整夜连续</title><link>https://xiliu.nhpwr.com/news/n-20261229-emergency.html</link>
+<pubDate>2026-12-29</pubDate><description>以夜间救援照明为例，说明系留供电的配置与收益。</description></item><item><title>通信中继系留无人机：1500V/30kW 长时值守配置</title><link>https://xiliu.nhpwr.com/news/n-20261230-relay.html</link>
+<pubDate>2026-12-30</pubDate><description>以 150m 高度通信中继任务为例，给出供电配置与光纤回传建议。</description></item><item><title>系留电源支持非标定制：电压、功率、接口与并机</title><link>https://xiliu.nhpwr.com/news/n-20261231-custom.html</link>
+<pubDate>2026-12-31</pubDate><description>介绍地面与机载系留电源的可定制项与定制流程。</description></item></channel></rss>

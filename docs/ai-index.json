@@ -1,0 +1,540 @@
+{
+ "domain": "https://xiliu.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "topic": "系留电源",
+ "updated": "2026-12-31",
+ "pages": [
+  {
+   "url": "https://xiliu.nhpwr.com/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/download.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/faq.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/about.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/contact.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/tg800.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/tg1000.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/tg1500.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/tg2000.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/ta-lv.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/ta-hv.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-5k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-10k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-15k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-10k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-20k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-30k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-20k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-30k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-40k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-30k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-40k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-60k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta48-3k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta60-10k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta72-15k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta96-20k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta300-20k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta400-30k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta800-30k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/product/nh-ta1000-40k.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/emergency-lighting.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/communication-relay.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/firefighting.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/security.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/power-inspection.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/petrochemical.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/broadcast.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/solution/forest-fire.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/emergency-management.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/fire-rescue.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/public-security.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/power-energy.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/petro-chem.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/industry/media-broadcast.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/tethered-power-system.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/hvdc-tether.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/voltage-drop-calculation.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/cable-length-height.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/selection-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/airborne-output-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/efficiency-loss.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/tech/protection-design.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-emergency-lighting-1000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-relay-1500v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-fire-2000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-inspection-1500v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-security-1000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/case/case-broadcast-1000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261220-tethered-intro.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261221-800v-1000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261222-1500v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261223-2000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261224-airborne.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261225-voltage-drop.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261226-protection.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261227-flycart.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261228-generator.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261229-emergency.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261230-relay.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/news/n-20261231-custom.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/products.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/tg800.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/tg1000.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/tg1500.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/tg2000.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/ta-lv.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/ta-hv.html",
+   "type": "page"
+  },
+  {
+   "url": "https://xiliu.nhpwr.com/en/contact.html",
+   "type": "page"
+  }
+ ],
+ "products": [
+  {
+   "name": "800V 5kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-5k.html",
+   "spec": "DC 0–800V 可调 ｜ 5kW ｜ AC 220V±15% 单相",
+   "summary": "800V 档 5kW 地面系留电源，输出 DC 0–800V 连续可调，AC 220V±15% 单相 输入，配套 NH-TA48-3K 机载电源，适用于3–6kg 级小型系留无人机、单兵照明与监控。"
+  },
+  {
+   "name": "800V 10kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-10k.html",
+   "spec": "DC 0–800V 可调 ｜ 10kW ｜ AC 220V/380V 单相或三相",
+   "summary": "800V 档 10kW 地面系留电源，输出 DC 0–800V 连续可调，AC 220V/380V 单相或三相 输入，配套 NH-TA48-3K、NH-TA60-10K 机载电源，适用于6–12kg 级系留无人机、应急照明与安防值守。"
+  },
+  {
+   "name": "800V 15kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg800-15k.html",
+   "spec": "DC 0–800V 可调 ｜ 15kW ｜ AC 380V±15% 三相四线",
+   "summary": "800V 档 15kW 地面系留电源，输出 DC 0–800V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA60-10K 机载电源，适用于10–18kg 级系留无人机、照明与镜头载荷。"
+  },
+  {
+   "name": "1000V 10kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-10k.html",
+   "spec": "DC 0–1000V 可调 ｜ 10kW ｜ AC 220V/380V 单相或三相",
+   "summary": "1000V 档 10kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 220V/380V 单相或三相 输入，配套 NH-TA60-10K 机载电源，适用于8–15kg 级系留无人机（M350、FlyCart 30 级）。"
+  },
+  {
+   "name": "1000V 20kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-20k.html",
+   "spec": "DC 0–1000V 可调 ｜ 20kW ｜ AC 380V±15% 三相四线",
+   "summary": "1000V 档 20kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA60-10K、NH-TA72-15K、NH-TA96-20K 机载电源，适用于15–30kg 级系留无人机（FlyCart 100 级）。"
+  },
+  {
+   "name": "1000V 30kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1000-30k.html",
+   "spec": "DC 0–1000V 可调 ｜ 30kW ｜ AC 380V±15% 三相四线",
+   "summary": "1000V 档 30kW 地面系留电源，输出 DC 0–1000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA72-15K、NH-TA96-20K、NH-TA400-30K 机载电源，适用于25–40kg 级大载重系留平台。"
+  },
+  {
+   "name": "1500V 20kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-20k.html",
+   "spec": "DC 0–1500V 可调 ｜ 20kW ｜ AC 380V±15% 三相四线",
+   "summary": "1500V 档 20kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA72-15K、NH-TA96-20K、NH-TA300-20K 机载电源，适用于15–30kg 级平台、长线缆与更高飞行高度。"
+  },
+  {
+   "name": "1500V 30kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-30k.html",
+   "spec": "DC 0–1500V 可调 ｜ 30kW ｜ AC 380V±15% 三相四线",
+   "summary": "1500V 档 30kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA96-20K、NH-TA300-20K、NH-TA400-30K 机载电源，适用于25–40kg 级平台、通信中继与消防。"
+  },
+  {
+   "name": "1500V 40kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg1500-40k.html",
+   "spec": "DC 0–1500V 可调 ｜ 40kW ｜ AC 380V±15% 三相四线",
+   "summary": "1500V 档 40kW 地面系留电源，输出 DC 0–1500V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA400-30K、NH-TA800-30K 机载电源，适用于40kg 级以上大载重平台。"
+  },
+  {
+   "name": "2000V 30kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-30k.html",
+   "spec": "DC 0–2000V 可调 ｜ 30kW ｜ AC 380V±15% 三相四线",
+   "summary": "2000V 档 30kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA800-30K、NH-TA1000-40K 机载电源，适用于长线缆 / 高海拔、大功率任务载荷。"
+  },
+  {
+   "name": "2000V 40kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-40k.html",
+   "spec": "DC 0–2000V 可调 ｜ 40kW ｜ AC 380V±15% 三相四线",
+   "summary": "2000V 档 40kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线 输入，配套 NH-TA800-30K、NH-TA1000-40K 机载电源，适用于大载重物流与消防系留平台。"
+  },
+  {
+   "name": "2000V 60kW 地面系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-tg2000-60k.html",
+   "spec": "DC 0–2000V 可调 ｜ 60kW ｜ AC 380V±15% 三相四线（并机柜 2×30kW）",
+   "summary": "2000V 档 60kW 地面系留电源，输出 DC 0–2000V 连续可调，AC 380V±15% 三相四线（并机柜 2×30kW） 输入，配套 NH-TA1000-40K 机载电源，适用于60kW 级并机扩容、双机冗余平台。"
+  },
+  {
+   "name": "1000V转48V 3kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta48-3k.html",
+   "spec": "DC 200–1000V 输入 ｜ DC 0–60V ｜ 3kW ｜ ≈1.0kg",
+   "summary": "机载系留电源，输入 DC 200–1000V，输出 DC 0–60V（48V / 14S 档（可调 0–60V）），3kW，≈1.0kg，配套 NH-TG800-5K 地面电源，用于3–6kg 级小型系留机、照明 / 监控载荷。"
+  },
+  {
+   "name": "1000V转60V 10kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta60-10k.html",
+   "spec": "DC 600–1000V 输入 ｜ DC 44–60V ｜ 10kW ｜ ≈3.0kg",
+   "summary": "机载系留电源，输入 DC 600–1000V，输出 DC 44–60V（14S–16S 电池总线），10kW，≈3.0kg，配套 NH-TG800-10K、NH-TG1000-10K、NH-TG1000-20K 地面电源，用于8–15kg 级系留机（M350、FlyCart 30 级）。"
+  },
+  {
+   "name": "1500V转72V 15kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta72-15k.html",
+   "spec": "DC 800–1500V 输入 ｜ DC 60–75V ｜ 15kW ｜ ≈4.5kg",
+   "summary": "机载系留电源，输入 DC 800–1500V，输出 DC 60–75V（18S–20S 电池总线），15kW，≈4.5kg，配套 NH-TG1000-20K、NH-TG1500-20K 地面电源，用于15–25kg 级系留机。"
+  },
+  {
+   "name": "1500V转96V 20kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta96-20k.html",
+   "spec": "DC 800–1500V 输入 ｜ DC 0–100V ｜ 20kW ｜ ≈6.0kg",
+   "summary": "机载系留电源，输入 DC 800–1500V，输出 DC 0–100V（24S 级高串电池总线），20kW，≈6.0kg，配套 NH-TG1000-30K、NH-TG1500-30K 地面电源，用于25–35kg 级大载重平台。"
+  },
+  {
+   "name": "1500V转300V 20kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta300-20k.html",
+   "spec": "DC 1000–1500V 输入 ｜ DC 0–300V 可调 ｜ 20kW ｜ ≈6.5kg",
+   "summary": "机载系留电源，输入 DC 1000–1500V，输出 DC 0–300V 可调（300V 中压任务负载供电），20kW，≈6.5kg，配套 NH-TG1500-20K、NH-TG1500-30K 地面电源，用于任务载荷供电、电推进辅助电源。"
+  },
+  {
+   "name": "1500V转400V 30kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta400-30k.html",
+   "spec": "DC 1000–1500V 输入 ｜ DC 0–400V 可调 ｜ 30kW ｜ ≈9.0kg",
+   "summary": "机载系留电源，输入 DC 1000–1500V，输出 DC 0–400V 可调（400V 中压电推进供电），30kW，≈9.0kg，配套 NH-TG1500-30K、NH-TG1500-40K 地面电源，用于大载重 / 电推进平台。"
+  },
+  {
+   "name": "2000V转800V 30kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta800-30k.html",
+   "spec": "DC 1500–2000V 输入 ｜ DC 0–800V 可调 ｜ 30kW ｜ ≈9.5kg",
+   "summary": "机载系留电源，输入 DC 1500–2000V，输出 DC 0–800V 可调（800V 高压电推进供电），30kW，≈9.5kg，配套 NH-TG2000-30K、NH-TG2000-40K 地面电源，用于高压电推进 / eVTOL 平台。"
+  },
+  {
+   "name": "2000V转1000V 40kW 机载系留电源",
+   "url": "https://xiliu.nhpwr.com/product/nh-ta1000-40k.html",
+   "spec": "DC 1500–2000V 输入 ｜ DC 0–1000V 可调 ｜ 40kW ｜ ≈12.0kg",
+   "summary": "机载系留电源，输入 DC 1500–2000V，输出 DC 0–1000V 可调（1000V 高压供电），40kW，≈12.0kg，配套 NH-TG2000-40K、NH-TG2000-60K 地面电源，用于40kW 级高压平台。"
+  }
+ ],
+ "solutions": [
+  {
+   "name": "应急照明系留供电方案",
+   "url": "https://xiliu.nhpwr.com/solution/emergency-lighting.html"
+  },
+  {
+   "name": "通信中继系留供电方案",
+   "url": "https://xiliu.nhpwr.com/solution/communication-relay.html"
+  },
+  {
+   "name": "消防与高层灭火供电方案",
+   "url": "https://xiliu.nhpwr.com/solution/firefighting.html"
+  },
+  {
+   "name": "公安安防与大型活动供电方案",
+   "url": "https://xiliu.nhpwr.com/solution/security.html"
+  },
+  {
+   "name": "电力巡检系留供电方案",
+   "url": "https://xiliu.nhpwr.com/solution/power-inspection.html"
+  },
+  {
+   "name": "石油化工与管道巡检方案",
+   "url": "https://xiliu.nhpwr.com/solution/petrochemical.html"
+  },
+  {
+   "name": "广电直播与影视航拍方案",
+   "url": "https://xiliu.nhpwr.com/solution/broadcast.html"
+  },
+  {
+   "name": "森林防火与边海防方案",
+   "url": "https://xiliu.nhpwr.com/solution/forest-fire.html"
+  }
+ ],
+ "industries": [
+  {
+   "name": "应急管理",
+   "url": "https://xiliu.nhpwr.com/industry/emergency-management.html"
+  },
+  {
+   "name": "消防救援",
+   "url": "https://xiliu.nhpwr.com/industry/fire-rescue.html"
+  },
+  {
+   "name": "公安安防",
+   "url": "https://xiliu.nhpwr.com/industry/public-security.html"
+  },
+  {
+   "name": "电力与新能源",
+   "url": "https://xiliu.nhpwr.com/industry/power-energy.html"
+  },
+  {
+   "name": "石油化工",
+   "url": "https://xiliu.nhpwr.com/industry/petro-chem.html"
+  },
+  {
+   "name": "广电与影视",
+   "url": "https://xiliu.nhpwr.com/industry/media-broadcast.html"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场1号楼1506"
+ }
+}

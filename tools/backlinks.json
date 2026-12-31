@@ -1,0 +1,59 @@
+[
+ {
+  "name": "rjcwild (TerraLink)",
+  "type": "simple",
+  "page": "https://rjcwild.xyz/add.php",
+  "post": "https://rjcwild.xyz/add.php",
+  "fields": {
+   "url": "$url",
+   "category_id": "12",
+   "title": "$title",
+   "description": "$desc",
+   "email": "$email"
+  },
+  "cooldown_days": 1
+ },
+ {
+  "name": "Zearches",
+  "type": "rich",
+  "page": "https://zearches.com/?directory=business-company",
+  "post": "https://zearches.com/submit.php",
+  "fields": {
+   "url": "$url",
+   "title": "$name",
+   "directory": "business-company",
+   "website_type": "business",
+   "pricing": "contact",
+   "access": "none",
+   "service_area": "Worldwide",
+   "language_choices[]": "English",
+   "description": "$desc"
+  },
+  "cooldown_days": 3
+ },
+ {
+  "name": "Jayde (Free listing)",
+  "type": "token",
+  "cooldown_days": 3,
+  "page": "https://www.jayde.com/submit.html",
+  "post": "https://www.jayde.com/submit.html",
+  "fields": {
+   "URL": "$url",
+   "EMAIL": "$email",
+   "BUSINESS_NAME": "$name",
+   "XDESCRIPTION": "$desc",
+   "NAME": "Nenghua Power",
+   "ADDRESS": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone, Jinan, Shandong, China",
+   "PHONE": "+8653168684888",
+   "ZIP": "250101",
+   "COUNTRY": "CN",
+   "STATE": "",
+   "INDUSTRY": "manufacturer_non_computer",
+   "FACEBOOK": "https://",
+   "TWITTER": "@",
+   "YOUTUBE": "https://",
+   "LOGO": "https://",
+   "GMAP": "https://"
+  }
+ }
+]

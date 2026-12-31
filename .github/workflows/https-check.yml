@@ -1,0 +1,20 @@
+name: https-cert-check
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # 每周一 11:30 Asia/Shanghai
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check HTTPS certificate expiry and site status
+        run: |
+          set -e
+          echo | openssl s_client -servername xiliu.nhpwr.com -connect xiliu.nhpwr.com:443 2>/dev/null | openssl x509 -noout -subject -issuer -dates -checkend 1209600
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://xiliu.nhpwr.com/)
+          echo "HTTP status: $code"
+          test "$code" = "200"
+          # GitHub Pages 对自定义域名自动签发并续期 Let's Encrypt 证书；本任务每周校验，证书剩余不足 14 天会失败并触发 GitHub 通知
