@@ -9807,6 +9807,899 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "https://linkrena.com/"
+  },
+  "totallyfreetools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://totallyfreetools.com/submit"
+  },
+  "somarkit.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://somarkit.com/en/submit",
+   "home": "https://somarkit.com/",
+   "type": "simple"
+  },
+  "utseven.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "saasdeals.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saasdeals.io/submit-a-deal/"
+  },
+  "soraveo.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://soraveo.org/submit"
+  },
+  "nicklaunches.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://nicklaunches.com/signin/?callbackUrl=/submit/"
+  },
+  "intelligencefor.me": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.intelligencefor.me/submit",
+   "home": "https://www.intelligencefor.me/",
+   "type": "simple"
+  },
+  "theaifact.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.theaifact.com/submit-a-tool/"
+  },
+  "thesaasdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thesaasdir.com/submit/"
+  },
+  "projectkickoff.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.projectkickoff.io/"
+  },
+  "xinquji.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://xinquji.com/submit.html"
+  },
+  "hau.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hau.xyz/directory/submit"
+  },
+  "toolindex.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://toolindex.net/submit"
+  },
+  "toolmaticai.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://toolmaticai.com/submit",
+   "home": "https://toolmaticai.com/",
+   "type": "simple"
+  },
+  "opendirs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://opendirs.com/en/submit"
+  },
+  "scrolllaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.scrolllaunch.com/products/makeitlast"
+  },
+  "indielineup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://indielineup.com/submit/"
+  },
+  "saaslineup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saaslineup.com/submit/"
+  },
+  "toolala.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "publishyoursaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://publishyoursaas.com/signin"
+  },
+  "launchkiwi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchkiwi.com/submit.html"
+  },
+  "launchbuck.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchbuck.com/login"
+  },
+  "theaitoolab.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://theaitoolab.com/"
+  },
+  "aifinderplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aifinderplus.com/item/meetassist"
+  },
+  "theaitoolsdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "thedevtoolsdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thedevtoolsdir.com/submit/"
+  },
+  "launchstag.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchstag.com/"
+  },
+  "submitmysaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://submitmysaas.com/sign-in?redirect=/projects/submit"
+  },
+  "themicrosaasdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://themicrosaasdir.com/submit/"
+  },
+  "rumblestack.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://rumblestack.co/"
+  },
+  "saasearch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "bricklaun.ch": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://bricklaun.ch/auth/sign-in?redirectTo=/submit"
+  },
+  "softgin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://softgin.com/login/?return=%2Fsubmit%2F"
+  },
+  "curlship.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://curlship.com/"
+  },
+  "dododirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://dododirectory.com/"
+  },
+  "nextbigproduct.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://nextbigproduct.com/"
+  },
+  "direct2app.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.direct2app.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "saasbison.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://saasbison.com/"
+  },
+  "swipetolaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://swipetolaunch.com/submit"
+  },
+  "thedevtoolslist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thedevtoolslist.com/submit/"
+  },
+  "saascubes.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://saascubes.com/"
+  },
+  "toolfio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://toolfio.com/"
+  },
+  "megalaun.ch": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://megalaun.ch/login?next=%2Fsubmit"
+  },
+  "launchscaler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.launchscaler.com/"
+  },
+  "aijet.cc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aijet.cc/"
+  },
+  "hotools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hotools.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "postlaunchkit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://postlaunchkit.com/directory/submit/"
+  },
+  "ai-findr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "mozolist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://mozolist.com/submit"
+  },
+  "aitoolzdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.aitoolzdir.com/"
+  },
+  "shipstry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://shipstry.com/"
+  },
+  "launchator.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchator.com/submit"
+  },
+  "launchzone.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchzone.co/"
+  },
+  "shiporsleep.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://shiporsleep.com/"
+  },
+  "appstackbuilder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://appstackbuilder.com/submit-tool"
+  },
+  "powerfulwebsites.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://powerfulwebsites.io/submit"
+  },
+  "hlist.cc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hlist.cc/"
+  },
+  "peerbear.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://peerbear.io/submit"
+  },
+  "productlaunchify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.productlaunchify.com/sign-in?redirect=/projects/submit"
+  },
+  "directoryhunt.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://directoryhunt.org/submit/"
+  },
+  "findscove.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://findscove.com/"
+  },
+  "aitoolscoop.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "topaitools4u.site": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.topaitools4u.site/submit"
+  },
+  "aigclist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aigclist.com/"
+  },
+  "launchkudos.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://launchkudos.com/login?next=%2Fsubmit"
+  },
+  "launch-list.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.launch-list.org/"
+  },
+  "shipdirs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://shipdirs.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "stackboo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://stackboo.com/sign-in?next=%2Fsubmit"
+  },
+  "roozna.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://roozna.com/"
+  },
+  "launchpact.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.launchpact.io/"
+  },
+  "skylaun.ch": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://skylaun.ch/"
+  },
+  "shipscroll.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://shipscroll.com/"
+  },
+  "hokai.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hokai.io/"
+  },
+  "toolcurio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://toolcurio.com/submit"
+  },
+  "superlaunchlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://superlaunchlist.com/"
+  },
+  "aitevon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://aitevon.com/advertise"
+  },
+  "alphashot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://alphashot.com/"
+  },
+  "altimateguide.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://altimateguide.com/request-inclusion"
+  },
+  "launchedink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchedink.com/submit/?plan=free"
+  },
+  "cravelin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://cravelin.com/"
+  },
+  "aiwebsitedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aiwebsitedirectory.com/submit"
+  },
+  "debvy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://debvy.com/submit"
+  },
+  "greatapps.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "artificin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://artificin.com/submit-ai-tool"
+  },
+  "costbench.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://costbench.com/"
+  },
+  "minylist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://minylist.com/submit"
+  },
+  "launchbear.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchbear.co/login?next=%2Fsubmit"
+  },
+  "findaiforwork.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://findaiforwork.com/auth/login?callbackUrl=%2Fsubmit%2Fnew"
+  },
+  "betterbuys.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "mintedsaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://mintedsaas.com/signin?next=%2Fsubmit"
+  },
+  "superlaunchai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://superlaunchai.com/auth/login?callbackUrl=%2Fsubmit"
+  },
+  "sitelike.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "findaifor.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://findaifor.me/"
+  },
+  "launchpadly.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchpadly.co/login?redirect=%2Fsubmit"
+  },
+  "awiser.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "verifiedtools.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.verifiedtools.info/"
+  },
+  "getlaunchpod.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://getlaunchpod.com/submit"
+  },
+  "aisotools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aisotools.com/submit"
+  },
+  "hicyou.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hicyou.com/login?next=/submit"
+  },
+  "saashammer.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "nextlaunch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://nextlaunch.io/sign-in?redirect=/projects/submit"
+  },
+  "microsaasexamples.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.microsaasexamples.com/submit",
+   "home": "https://www.microsaasexamples.com/",
+   "type": "token"
+  },
+  "buildlist.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "saaslocator.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saaslocator.net/login"
+  },
+  "saasaur.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saasaur.com/login"
+  },
+  "tastedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tastedir.com/"
+  },
+  "vibetoyou.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://vibetoyou.com/"
+  },
+  "shipthing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://shipthing.com/sign-in?redirect=/projects/submit"
+  },
+  "aidreamhub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aidreamhub.com/submit"
+  },
+  "vibecodinglist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://vibecodinglist.com/"
+  },
+  "thetoolsverse.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://thetoolsverse.com/"
+  },
+  "aixlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aixlist.com/submit"
+  },
+  "vantaige.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "findalternate.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://findalternate.com/auth/signin"
+  },
+  "productfame.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://productfame.com/"
+  },
+  "maqtoob.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://maqtoob.com/"
+  },
+  "aitools.xyz": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://aitools.xyz/submit-tool",
+   "home": "https://aitools.xyz/",
+   "type": "simple"
+  },
+  "utilo.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://utilo.io/submit"
+  },
+  "boringcashcow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://boringcashcow.com/products/submit"
+  },
+  "ftify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ftify.com/login"
+  },
+  "appboard.pro": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://appboard.pro/"
+  },
+  "webcatalog.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://webcatalog.io/en"
+  },
+  "popwebtools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "ai123.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://cn.ai123.com/"
+  },
+  "manytools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://manytools.com/submit-tool/"
+  },
+  "ainave.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ainave.com/submit/products"
+  },
+  "launchboosts.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchboosts.com/"
+  },
+  "launchvoid.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.launchvoid.com/login?next=%2Fsubmit"
+  },
+  "ainavhub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ainavhub.com/submit"
+  },
+  "forg.to": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://forg.to/"
+  },
+  "huntscreens.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "indieshowcase.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://indieshowcase.io/login?next=/submit"
+  },
+  "usefuturestack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.usefuturestack.com/submit"
+  },
+  "saatlas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saatlas.com/en/submit/"
+  },
+  "topbestalternatives.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.topbestalternatives.com/"
+  },
+  "softwareontheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://softwareontheweb.com/add-product"
+  },
+  "toolifynav.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://toolifynav.com/submit"
+  },
+  "findasaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://findasaas.com/submit"
+  },
+  "onlinestool.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://onlinestool.com/"
+  },
+  "nav4ai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "tooltrim.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tooltrim.com/en"
+  },
+  "domain-rating.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://domain-rating.com/"
+  },
+  "inuidea.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://inuidea.com/"
+  },
+  "riseto.top": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "reviewai.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://reviewai.net/"
+  },
+  "desifounder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://desifounder.com/"
+  },
+  "supaaah.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://supaaah.com/"
+  },
+  "aicoming.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aicoming.net/"
+  },
+  "findgreatsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.findgreatsites.com/"
+  },
+  "listyourproject.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.listyourproject.com/"
   }
  }
 }

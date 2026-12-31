@@ -270,5 +270,89 @@
   "cooldown_days": 7,
   "auto": true,
   "added": "2027-01-01"
+ },
+ {
+  "name": "somarkit.com (auto)",
+  "type": "simple",
+  "page": "https://somarkit.com/en/submit",
+  "post": "https://somarkit.com/submit",
+  "fields": {
+   "name": "$name",
+   "url": "$url",
+   "description": "$desc",
+   "tags": "",
+   "submitter_name": "",
+   "submitter_email": "$email",
+   "website": "$url",
+   "note": "",
+   "category_id": "1"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "intelligencefor.me (auto)",
+  "type": "simple",
+  "page": "https://www.intelligencefor.me/submit",
+  "post": "https://www.intelligencefor.me/submit",
+  "fields": {
+   "name": "$name",
+   "url": "$url",
+   "submitter_name": "",
+   "email": "$email",
+   "description": "$desc",
+   "category": "llms-chatbots"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "toolmaticai.com (auto)",
+  "type": "simple",
+  "page": "https://toolmaticai.com/submit",
+  "post": "https://toolmaticai.com/submit",
+  "fields": {
+   "name": "$name",
+   "website": "$url",
+   "email": "$email",
+   "description": "$desc",
+   "category": "business"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "microsaasexamples.com (auto)",
+  "type": "token",
+  "page": "https://www.microsaasexamples.com/submit",
+  "post": "https://www.microsaasexamples.com/api/submit",
+  "fields": {
+   "company": "$name",
+   "name": "$name",
+   "email": "$email",
+   "url": "$url"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "aitools.xyz (auto)",
+  "type": "simple",
+  "page": "https://aitools.xyz/submit-tool",
+  "post": "https://aitools.xyz/submit-tool",
+  "fields": {
+   "name": "$name",
+   "title": "$title",
+   "website_url": "$url",
+   "excerpt": "",
+   "description": "$desc"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
  }
 ]

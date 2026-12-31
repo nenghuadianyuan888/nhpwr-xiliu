@@ -92,8 +92,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "cawebdir.com": {
   "last_date": "2027-01-01",
@@ -147,11 +147,11 @@
   "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
-   "error": "HTTP 400 {\"error\":\"Invalid JSON\"}"
+   "error": "GET HTTP Error 503: Service Unavailable"
   },
   "ok_count": 0,
-  "try_count": 1,
-  "fails": 1
+  "try_count": 2,
+  "fails": 2
  },
  "pithmark.com (auto)": {
   "last_date": "2027-01-01",
@@ -160,6 +160,64 @@
    "code": 200,
    "final": "https://pithmark.com/submit?error=rejected",
    "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "somarkit.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 204,
+   "final": "https://somarkit.com/submit",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "intelligencefor.me (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.intelligencefor.me/submit?success=true",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "toolmaticai.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://toolmaticai.com/submit",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "microsaasexamples.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.microsaasexamples.com/api/submit",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "aitools.xyz (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP 405 <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <link "
   },
   "ok_count": 0,
   "try_count": 1,
