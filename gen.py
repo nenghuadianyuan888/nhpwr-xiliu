@@ -10,6 +10,21 @@ def rel(d):
     return "../" * d
 
 
+# 资讯分类（key 用于 /news/cat/{key}.html 聚合页，value 为文章 cat 字段）
+CATS = [("buy", "采购与报价"), ("select", "选型指南"), ("tech", "技术文章"), ("fault", "维护与故障"), ("industry", "行业应用")]
+CAT_KEY = {v: k for k, v in CATS}
+
+# 方案 / 行业页「延伸阅读」匹配词（按标题命中）
+REL_TERMS = {
+    "emergency-lighting": ["应急照明", "应急"], "communication-relay": ["通信中继"], "firefighting": ["消防救援", "高层灭火"],
+    "security": ["安防", "大型活动"], "power-inspection": ["电力巡检", "巡检"], "petrochemical": ["石油化工", "管道"],
+    "broadcast": ["广电", "影视", "直播"], "forest-fire": ["森林防火", "边防", "海防"],
+    "emergency-management": ["应急管理", "应急"], "fire-rescue": ["消防救援", "消防"],
+    "public-security": ["公安", "安防"], "power-energy": ["电力", "新能源", "光伏", "风电"],
+    "petro-chem": ["石油化工", "石化", "管道"], "media-broadcast": ["广电", "影视", "直播"],
+}
+
+
 class Site:
     def __init__(self, pack):
         self.p = pack
@@ -68,7 +83,8 @@ class Site:
     <li><a href="{rel(d)}solution.html">解决方案</a></li><li><a href="{rel(d)}industry.html">应用行业</a></li>
     <li><a href="{rel(d)}tech.html">技术文章</a></li><li><a href="{rel(d)}download.html">资料下载</a></li>
     <li><a href="{rel(d)}faq.html">常见问题</a></li><li><a href="{rel(d)}news.html">新闻资讯</a></li>
-    <li><a href="{rel(d)}about.html">关于我们</a></li></ul>
+    <li><a href="{rel(d)}about.html">关于我们</a></li><li><a href="{rel(d)}sitemap.html">网站地图</a></li></ul>
+    <h4 style="margin-top:22px">资讯分类</h4><ul>{"".join(f'<li><a href="{rel(d)}news/cat/{k}.html">{v}</a></li>' for k, v in CATS)}</ul>
     <h4 style="margin-top:22px">联系方式</h4><ul><li>电话：{p["tel"]}</li><li>手机/微信：{p["mobile"]}</li></ul></div>
   <div><h4>微信咨询</h4><div class="ft-qr"><div><img src="{rel(d)}assets/img/qr-wechat.jpg" alt="客服微信二维码"><small>微信 / WhatsApp<br>{p["whatsapp"]}</small></div></div>
   <div class="idx-links"><a href="{rel(d)}sitemap.xml">sitemap</a><a href="{rel(d)}robots.txt">robots</a><a href="{rel(d)}llms.txt">llms.txt</a><a href="{rel(d)}llms-full.txt">llms-full</a><a href="{rel(d)}ai-index.json">AI 索引</a><a href="{rel(d)}rss.xml">RSS</a></div></div>
@@ -85,7 +101,9 @@ class Site:
 <link rel="canonical" href="{self.D}{path}">
 <link rel="alternate" hreflang="zh-CN" href="{self.D}{path}">
 <link rel="alternate" hreflang="x-default" href="{self.D}{path}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="{p["name"]}">
+<link rel="alternate" type="application/rss+xml" title="{E(p["name"])} · 新闻与技术资讯" href="{self.D}/rss.xml">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="{p["name"]}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{self.D}{path}"><meta property="og:image" content="{self.D}{og}">
 <meta name="twitter:card" content="summary_large_image">
@@ -229,7 +247,10 @@ class Site:
   <div class="n-list">{news}</div>
 </div></section>
 {self.cta()}'''
-        self.page(p["title"], p["desc"], "/index.html", body, 0, active="index")
+        ws = {"@context":"https://schema.org","@type":"WebSite","name":p["name"],"alternateName":p["brand"]+" · 无人机系留电源","url":self.D+"/","inLanguage":["zh-CN","en"],
+              "publisher":{"@type":"Organization","name":p["name"],"logo":{"@type":"ImageObject","url":self.D+"/assets/img/logo.svg"}}}
+        self.page(p["title"], p["desc"], "/index.html", body, 0, active="index",
+                  extra=f'<script type="application/ld+json">{json.dumps(ws,ensure_ascii=False)}</script>')
 
     # ---------- 产品 ----------
     def build_products(self):
@@ -265,8 +286,10 @@ class Site:
 </div></div></section>
 <section class="sec alt"><div class="wrap">{self.sec_head("PRODUCTS", l["name"] + "系列产品", "", "全部产品", "product.html", 1)}
   <div class="p-grid">{cards}</div></div></section>{self.cta(1)}'''
-        self.page(l["name"] + "_" + l["spec"].replace(" ", ""), l["brief"], f'/product/{l["slug"]}.html', body, 1, active="product",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(l["faq"])}</script>')
+        lp = "/product/" + l["slug"] + ".html"
+        self.page(l["name"] + "_" + l["spec"].replace(" ", ""), l["brief"], lp, body, 1, active="product",
+                  extra=f'<script type="application/ld+json">{self.faq_schema(l["faq"])}</script>'
+                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("产品中心", "product.html"), (l["name"], None)], lp)}</script>')
 
     def build_product_detail(self, x):
         p = self.p
@@ -306,9 +329,13 @@ class Site:
   {self.aside(d, related)}
 </div></div></section>{self.cta(d)}'''
         ppath = "/product/" + x["slug"] + ".html"
+        prod_ld = {"@context":"https://schema.org","@type":"Product","name":x["name"],"description":x["brief"],"image":self.D+"/assets/img/products/"+x["img"],
+                   "url":self.D+ppath,"category":x["line_name"],"brand":{"@type":"Brand","name":p["brand"]},
+                   "manufacturer":{"@type":"Organization","name":p["name"],"url":self.D+"/"},"additionalProperty":[{"@type":"PropertyValue","name":a,"value":b} for a,b in x["params"][:8]]}
         self.page(x["name"] + "_" + x["line_name"] + "_能华机电", x["brief"], ppath, body, d, active="product",
                   extra=f'<script type="application/ld+json">{self.faq_schema(x["faq"])}</script>'
-                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("产品中心", "product.html"), (x["name"], None)], ppath)}</script>')
+                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("产品中心", "product.html"), (x["name"], None)], ppath)}</script>'
+                        f'<script type="application/ld+json">{json.dumps(prod_ld,ensure_ascii=False)}</script>')
 
     # ---------- 解决方案 ----------
     def build_solution_list(self):
@@ -316,7 +343,7 @@ class Site:
         cards = "".join(f'''<a class="i-card" href="solution/{s["slug"]}.html"><span class="no">0{n+1}</span>
   <div class="fig"><img src="assets/img/products/{s["img"]}" alt="{E(s["name"])}" loading="lazy"></div>
   <div class="bd"><h3>{s["name"]}</h3><p>{E(s["brief"])}</p></div></a>''' for n, s in enumerate(p["solutions"]))
-        body = self.page_hero("解决方案", p["sol_page_p"], "p19.png", [("首页", "index.html"), ("解决方案", None)], ["应急照明", "通信中继", "消防救援", "安防值守", "电力巡检"]) + f'''
+        body = self.page_hero("解决方案", p["sol_page_p"], "p19.webp", [("首页", "index.html"), ("解决方案", None)], ["应急照明", "通信中继", "消防救援", "安防值守", "电力巡检"]) + f'''
 <section class="sec dark"><div class="wrap"><div class="i-grid">{cards}</div></div></section>
 <section class="sec"><div class="wrap">{self.sec_head("COMPARE", "四档地面电压怎么比", "同样功率下，电压越高电流越小、线缆越轻，但绝缘与连接器要求也越高。")}
 <table class="tb" style="background:#fff"><tr><th>对比项</th><th>800V 档</th><th>1000V 档</th><th>1500V 档</th><th>2000V 档</th></tr>
@@ -352,13 +379,16 @@ class Site:
     <h2>价值测算</h2><p>{E(s["value"])}</p>
     <div class="note">测算为示例口径，实际节电量与投资回收期需按当地电价、负载率与运行时长核算。</div>
     <h2>常见问题</h2>{self.faq(s["faq"])}
+    {self.rel_articles_html(s["slug"], d)}
   </div>
   {self.aside(d, rel[:4])}
 </div></div></section>
 <section class="sec alt"><div class="wrap">{self.sec_head("PRODUCTS", "该方案用到的产品", "", "全部产品", "product.html", d)}
   <div class="p-grid">{pcards}</div></div></section>{self.cta(d)}'''
-        self.page(s["name"] + "_" + s["tag"] + "_能华机电", s["brief"], f'/solution/{s["slug"]}.html', body, d, active="solution",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(s["faq"])}</script>')
+        sp = "/solution/" + s["slug"] + ".html"
+        self.page(s["name"] + "_" + s["tag"] + "_能华机电", s["brief"], sp, body, d, active="solution",
+                  extra=f'<script type="application/ld+json">{self.faq_schema(s["faq"])}</script>'
+                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("解决方案", "solution.html"), (s["name"], None)], sp)}</script>')
 
     # ---------- 应用行业 ----------
     def build_industry_list(self):
@@ -366,7 +396,7 @@ class Site:
         cards = "".join(f'''<a class="i-card" href="industry/{i["slug"]}.html"><span class="no">0{n+1}</span>
   <div class="fig"><img src="assets/img/products/{i["img"]}" alt="{E(i["name"])}" loading="lazy"></div>
   <div class="bd"><h3>{i["name"]}</h3><p>{E(i["brief"])}</p></div></a>''' for n, i in enumerate(p["industries"]))
-        body = self.page_hero("应用行业", p["ind_page_p"], "p26.png", [("首页", "index.html"), ("应用行业", None)]) + f'''
+        body = self.page_hero("应用行业", p["ind_page_p"], "p26.webp", [("首页", "index.html"), ("应用行业", None)]) + f'''
 <section class="sec dark"><div class="wrap"><div class="i-grid">{cards}</div></div></section>{self.cta()}'''
         self.page("应用行业_" + p["brand_kw"] + "_能华机电", p["ind_page_p"], "/industry.html", body, 0, active="industry")
 
@@ -389,6 +419,7 @@ class Site:
     <ul>{pains}</ul>
     <h2>对应做法</h2><ul>{sols}</ul>
     <h2>典型配置区间</h2><table class="tb">{table}</table>
+    {self.rel_articles_html(ind["slug"], d)}
   </div>
   {self.aside(d, rel)}
 </div></div></section>
@@ -404,7 +435,7 @@ class Site:
         items = "".join(f'''<article class="n-item"><a href="tech/{t["slug"]}.html">
   <div class="thumb"><img src="assets/img/products/{t["img"]}" alt="{E(t["title"])}" loading="lazy"></div>
   <div class="bd"><time>{t.get("date","")}</time><h3>{E(t["title"])}</h3><p>{E(t["desc"][:80])}…</p></div></a></article>''' for t in p["tech"])
-        body = self.page_hero("技术文章", p["tech_page_p"], "p4.png", [("首页", "index.html"), ("技术文章", None)]) + f'''
+        body = self.page_hero("技术文章", p["tech_page_p"], "p4.webp", [("首页", "index.html"), ("技术文章", None)]) + f'''
 <section class="sec"><div class="wrap"><div class="n-list">{items}</div>
 <div class="box" style="margin-top:30px;padding:24px;border:1px solid var(--line);background:#fff">
   <h3 style="color:var(--navy);font-size:18px;margin-bottom:8px">资料下载</h3>
@@ -427,8 +458,14 @@ class Site:
     <div class="note">本文为技术说明，参数以项目技术协议与现场实测为准。</div></div>
   {self.aside(d)}
 </div></div></section>{self.cta(d)}'''
-        self.page(t["title"] + "_能华机电", t["desc"], f'/tech/{t["slug"]}.html', body, d, active="tech",
-                  extra=f'''<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"TechArticle","headline":t["title"],"description":t["desc"],"datePublished":t.get("date",""),"author":{"@type":"Organization","name":p["name"]}},ensure_ascii=False)}</script>''')
+        tp = "/tech/" + t["slug"] + ".html"
+        tld = {"@context":"https://schema.org","@type":"TechArticle","headline":t["title"],"description":t["desc"],
+               "mainEntityOfPage":{"@type":"WebPage","@id":self.D+tp},"datePublished":t.get("date",""),"dateModified":t.get("date",""),
+               "image":[self.D+"/assets/img/products/"+t["img"]],"inLanguage":"zh-CN","isAccessibleForFree":True,
+               "author":{"@type":"Organization","name":p["name"],"url":self.D+"/"},"publisher":{"@type":"Organization","name":p["name"],"logo":{"@type":"ImageObject","url":self.D+"/assets/img/logo.svg"}}}
+        self.page(t["title"] + "_能华机电", t["desc"], tp, body, d, active="tech",
+                  extra=f'<script type="application/ld+json">{json.dumps(tld,ensure_ascii=False)}</script>'
+                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("技术文章", "tech.html"), (t["title"], None)], tp)}</script>')
 
     # ---------- 资料下载 ----------
     def build_download(self):
@@ -436,7 +473,7 @@ class Site:
         cards = "".join(f'''<div class="n-item" style="padding:22px"><time>{d["tag"]}</time><h3 style="margin:6px 0">{E(d["title"])}</h3>
 <p style="color:var(--gray);font-size:13.5px">{E(d["desc"])}</p>
 <p style="margin-top:10px;font-size:13px"><a style="color:var(--blue)" href="{d["href"]}">{d["action"]} →</a></p></div>''' for d in p["downloads"])
-        body = self.page_hero("资料下载", p["dl_page_p"], "p22.png", [("首页", "index.html"), ("资料下载", None)], ["选型指南", "参数速查", "计算方法"]) + f'''
+        body = self.page_hero("资料下载", p["dl_page_p"], "p22.webp", [("首页", "index.html"), ("资料下载", None)], ["选型指南", "参数速查", "计算方法"]) + f'''
 <section class="sec"><div class="wrap"><div class="n-list">{cards}</div>
 <div class="note" style="margin-top:26px">资料为在线页面；需要完整版选型手册或参数表请在<a href="contact.html" style="color:var(--blue)">联系我们</a>留言，注明项目功率与电压等级，工程师发送对应版本。</div></div></section>{self.cta()}'''
         self.page("系留电源资料下载_选型指南与参数速查_能华机电", p["dl_page_p"], "/download.html", body, 0, active="tech")
@@ -449,7 +486,7 @@ class Site:
             items = "".join(f'<details><summary>{E(a)}</summary><div class="a">{E(b)}</div></details>' for a, b in g["items"])
             groups += f'<h2>{g["group"]}</h2><div class="faq">{items}</div>'
         all_faq = [x for g in p["faq_groups"] for x in g["items"]]
-        body = self.page_hero("常见问题", "系留电源功率、电压、机载配对、线缆压降与安全保护的常见问题解答。", "p19.png", [("首页", "index.html"), ("常见问题", None)], ["30+ 问答"]) + f'''
+        body = self.page_hero("常见问题", "系留电源功率、电压、机载配对、线缆压降与安全保护的常见问题解答。", "p19.webp", [("首页", "index.html"), ("常见问题", None)], ["30+ 问答"]) + f'''
 <section class="article"><div class="wrap"><div class="article-grid">
   <div class="prose">{groups}</div>
   {self.aside(0)}
@@ -463,7 +500,7 @@ class Site:
         items = "".join(f'''<article class="n-item"><a href="case/{c["slug"]}.html">
   <div class="thumb"><img src="assets/img/products/{c["img"]}" alt="{E(c["title"])}" loading="lazy"></div>
   <div class="bd"><time>{c["tag"]}</time><h3>{E(c["title"])}</h3><p>{E(c["brief"][:80])}…</p></div></a></article>''' for c in p["cases"])
-        body = self.page_hero("典型配置", p["case_page_p"], "p4.png", [("首页", "index.html"), ("典型配置", None)]) + f'''
+        body = self.page_hero("典型配置", p["case_page_p"], "p4.webp", [("首页", "index.html"), ("典型配置", None)]) + f'''
 <section class="sec"><div class="wrap"><div class="n-list">{items}</div>
   <div class="note" style="margin-top:26px">以上为典型配置参考，不代表具体项目业绩；容量、分组与接口按项目技术协议确定。</div></div></section>{self.cta()}'''
         self.page("典型配置_" + p["brand_kw"] + "_能华机电", p["case_page_p"], "/case.html", body, 0, active="case")
@@ -488,6 +525,34 @@ class Site:
         n = len(self.p["news"])
         return max(1, (n + ps - 1) // ps), ps
 
+    def articles_for(self, terms, k=12):
+        """从全量文章中按标题关键词均匀抽取 k 篇（结果缓存，供方案/行业页延伸阅读使用）。"""
+        cache = getattr(self, "_artcache", None)
+        if cache is None:
+            cache = self._artcache = {}
+        key = (tuple(terms), k)
+        if key in cache:
+            return cache[key]
+        hits = [x for x in reversed(self.p["news"]) if any(t in x["title"] for t in terms)]
+        if len(hits) > k:
+            step = len(hits) / k
+            hits = [hits[int(i * step)] for i in range(k)]
+        cache[key] = hits[:k]
+        return cache[key]
+
+    def rel_articles_html(self, slug, d):
+        terms = REL_TERMS.get(slug)
+        if not terms:
+            return ""
+        arts = self.articles_for(terms)
+        if not arts:
+            return ""
+        up = rel(d)
+        lis = "".join(f'<li><a href="{up}news/{a["slug"]}.html">{E(a["title"])}</a></li>' for a in arts)
+        return (f'<h2>延伸阅读</h2><ul>{lis}</ul>'
+                f'<p class="note">更多相关文章见<a href="{up}news.html" style="color:var(--blue)">新闻资讯</a>与'
+                f'<a href="{up}news/cat/industry.html" style="color:var(--blue)">行业应用</a>栏目。</p>')
+
     def _rel_for(self, n, k=6):
         """相关阅读：同类别相邻 k 篇（O(1) 索引，环形取相邻，避免 O(N^2) 过滤）。"""
         if getattr(self, "_relcache", None) is None:
@@ -509,6 +574,76 @@ class Site:
         i = slug2idx.get(n["slug"])
         picks = relmap.get(i, []) if i is not None else []
         return [self.p["news"][j] for j in picks[:k]]
+
+    # ---------- 资讯分类聚合页 ----------
+    CAT_INTRO = {
+        "buy": ("系留电源采购与报价", "汇总系留无人机地面电源的采购流程、报价影响因素、配置清单核对、交货周期、验收标准与合同技术条款等文章，帮助采购与项目人员把功率、电压档、线缆长度与机载电源配对一次说清，减少反复询价与配置返工。"),
+        "select": ("系留电源选型指南", "按电压档（800V/1000V/1500V/2000V）、功率等级（3–60kW）、机载电源配对、线缆截面与压降、单相三相输入等维度整理选型文章，给出不同载荷、悬停高度与续航目标下的配置思路与常见误区。"),
+        "tech": ("系留电源技术文章", "覆盖高压直流变换、PFC 与 LLC 拓扑、绝缘与安规、线缆压降与热管理、并机均流、EMC 与保护逻辑等方向的技术说明，讲清原理、参数口径与工程落地要点。"),
+        "fault": ("系留电源维护与故障", "整理地面电源与机载电源的日常巡检、散热清洁、连接器与线缆检查、过压过流告警、输入缺相、均流异常等故障的排查步骤与维护周期建议，降低现场停机时间。"),
+        "industry": ("系留电源行业应用", "面向应急照明、通信中继、消防救援、公安安防、电力巡检、石油化工、广电影视、森林防火与边海防等场景，说明系留供电的配置差异、作业流程与典型案例思路。"),
+    }
+
+    def build_cat_hubs(self):
+        p = self.p
+        news = p["news"]
+        bycat = {}
+        for x in news:
+            bycat.setdefault(x.get("cat", ""), []).append(x)
+        for idx, (k, v) in enumerate(CATS):
+            arr = list(reversed(bycat.get(v, [])))
+            total = len(arr)
+            show = arr[:200]
+            d = 2
+            up = rel(d)
+            title_kw, intro = self.CAT_INTRO[k]
+            others = "".join(f'<a href="{k2}.html" style="display:inline-block;margin:0 10px 8px 0;padding:5px 12px;border:1px solid #d9dee8;border-radius:16px;font-size:13.5px">{v2}（{len(bycat.get(v2, []))}）</a>'
+                             for k2, v2 in CATS if k2 != k)
+            items = "".join(f'''<li><a href="{up}news/{n["slug"]}.html"><time>{n["date"]}</time>
+  <div><h3>{E(n["title"])}</h3><p>{E(n["desc"])}</p></div><span class="arw">→</span></a></li>''' for n in show)
+            body = self.page_hero(title_kw + "大全", f"系留无人机{title_kw}栏目，收录 {total} 篇相关文章，按发布时间倒序排列，先读最新 200 篇。", "p4.webp",
+                                  [("首页", "index.html"), ("新闻资讯", "news.html"), (v, None)], [f"共 {total} 篇", title_kw], d) + f'''
+<section class="sec"><div class="wrap"><div class="prose" style="max-width:100%"><p>{E(intro)}</p>
+<p>本栏目共 <strong>{total}</strong> 篇，下方列出最新 {len(show)} 篇；更早文章可在<a href="{up}news.html" style="color:var(--blue)">新闻资讯</a>按页翻阅，或前往<a href="{up}sitemap.html" style="color:var(--blue)">网站地图</a>查看全站栏目。</p></div>
+<div style="margin:18px 0 6px;font-size:14px"><strong style="color:var(--navy)">其他分类：</strong>{others}</div>
+<div class="news-list" style="margin-top:14px"><ul>{items}</ul></div>
+<div class="pager" style="text-align:center;margin-top:26px"><a class="btn line" href="{up}news.html">查看全部 {len(news)} 篇资讯 →</a></div>
+</div></section>{self.cta(d)}'''
+            path = f"/news/cat/{k}.html"
+            self.page(f"{title_kw}大全_{title_kw}_能华机电",
+                      f"系留无人机{title_kw}大全，共 {total} 篇：{intro}",
+                      path, body, d, active="news",
+                      extra=f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("新闻资讯", "news.html"), (v, None)], path)}</script>'
+                            f'<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":title_kw,"url":self.D+path,"isPartOf":{"@type":"WebSite","name":p["name"],"url":self.D+"/"}},ensure_ascii=False)}</script>')
+
+    # ---------- HTML 网站地图 ----------
+    def build_sitemap_page(self):
+        p = self.p
+        news = list(reversed(p["news"]))[:120]
+        def block(title, links):
+            return f'<div class="box" style="padding:22px"><h2 style="font-size:19px;margin:0 0 10px">{title}</h2><ul style="line-height:1.9">' + "".join(
+                f'<li><a href="{h}">{E(t)}</a></li>' for t, h in links) + "</ul></div>"
+        core = [("首页", "index.html"), ("产品中心", "product.html"), ("解决方案", "solution.html"), ("应用行业", "industry.html"),
+                ("技术文章", "tech.html"), ("典型配置", "case.html"), ("新闻资讯", "news.html"), ("资料下载", "download.html"),
+                ("常见问题", "faq.html"), ("关于我们", "about.html"), ("联系我们", "contact.html"), ("English", "en/index.html")]
+        cols = [
+            block("核心页面", core),
+            block("产品线", [(l["name"], f'product/{l["slug"]}.html') for l in p["lines"]] + [("全部产品", "product.html")]),
+            block("解决方案", [(s["name"], f'solution/{s["slug"]}.html') for s in p["solutions"]]),
+            block("应用行业", [(i["name"], f'industry/{i["slug"]}.html') for i in p["industries"]]),
+            block("产品型号", [(x["name"], f'product/{x["slug"]}.html') for x in p["products"]]),
+            block("技术文章", [(t["title"], f'tech/{t["slug"]}.html') for t in p["tech"]]),
+            block("典型配置", [(c["title"], f'case/{c["slug"]}.html') for c in p["cases"]]),
+            block("资讯分类", [(v, f'news/cat/{k}.html') for k, v in CATS]),
+            block("最新资讯", [(n["title"], f'news/{n["slug"]}.html') for n in news]),
+        ]
+        body = self.page_hero("网站地图", "济南能华机电系留电源全站导航：产品线、型号、解决方案、应用行业、技术文章、资讯分类与最新文章直达。", "p8.webp",
+                              [("首页", "index.html"), ("网站地图", None)]) + f'''
+<section class="sec"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px">{"".join(cols)}</div>
+<p class="note" style="margin-top:22px">以上为栏目与最新内容入口；全站 {len(p["news"])} 篇文章的完整清单见 <a href="sitemap.xml" style="color:var(--blue)">sitemap.xml</a>，最新 120 篇另见 <a href="rss.xml" style="color:var(--blue)">RSS</a> 与 <a href="ai-index.json" style="color:var(--blue)">AI 索引</a>。</p>
+</div></section>{self.cta()}'''
+        self.page("网站地图_系留电源网站全站导航_能华机电", "济南能华机电系留电源官方网站地图：集中列出产品线、产品型号、解决方案、应用行业、技术文章、资讯分类与最新文章入口，便于快速定位所需页面。",
+                  "/sitemap.html", body, 0, active="")
 
     def build_news_list(self):
         p = self.p
@@ -549,8 +684,11 @@ class Site:
             h1 = "新闻资讯" if page == 1 else f"新闻资讯（第 {page} 页）"
             crumb = [("首页", "index.html"), ("新闻资讯", None)] if page == 1 else [("首页", "index.html"), ("新闻资讯", "news.html"), (f"第 {page} 页", None)]
             hero_desc = p["news_page_p"] if page == 1 else f"第 {page} 页，共 {total} 篇系留电源技术、选型与采购文章。"
-            body = self.page_hero(h1, hero_desc, "p2.png", crumb, d=d) + f'''
-<section class="sec"><div class="wrap"><p class="note" style="margin-bottom:14px">共 {total} 篇文章 · 第 {page} / {npages} 页</p><div class="news-list"><ul>
+            pre_cat = "news/cat/" if page == 1 else "../cat/"
+            hubs = "".join(f'<a href="{pre_cat}{k}.html" style="display:inline-block;margin:0 10px 8px 0;padding:5px 12px;border:1px solid #d9dee8;border-radius:16px;font-size:13.5px">{v}</a>' for k, v in CATS)
+            body = self.page_hero(h1, hero_desc, "p2.webp", crumb, d=d) + f'''
+<section class="sec"><div class="wrap"><div style="margin-bottom:16px;font-size:14px"><strong style="color:var(--navy)">分类直达：</strong>{hubs}</div>
+<p class="note" style="margin-bottom:14px">共 {total} 篇文章 · 第 {page} / {npages} 页</p><div class="news-list"><ul>
 <!-- NEWS_ITEMS_START -->{items}<!-- NEWS_ITEMS_END -->
 </ul></div>{pager}</div></section>{self.cta(d)}'''
             if page == 1:
@@ -571,15 +709,28 @@ class Site:
         if rels:
             rel_news = '<div class="box"><h4>相关阅读</h4><ul>' + "".join(
                 f'<li><a href="{x["slug"]}.html">{E(x["title"])}</a></li>' for x in rels) + "</ul></div>"
+        cat = n.get("cat", "技术文章")
+        ckey = CAT_KEY.get(cat, "tech")
+        crumb = [("首页", "index.html"), ("新闻资讯", "news.html"), (cat, f"news/cat/{ckey}.html"), (n["title"], None)]
         body = self.page_hero(n["title"], n["desc"], n["img"],
-                              [("首页", "index.html"), ("新闻资讯", "news.html"), (n.get("cat", "技术文章"), None)],
-                              [n["date"], n.get("cat", "技术文章")], d) + f'''
+                              [("首页", "index.html"), ("新闻资讯", "news.html"), (cat, f"news/cat/{ckey}.html")],
+                              [n["date"], cat], d) + f'''
 <section class="article"><div class="wrap"><div class="article-grid">
   <div class="prose">{txt}<div class="note">本文为技术说明，参数以项目技术协议与现场实测为准。</div></div>
   {self.aside(d, rel_news=rel_news)}
 </div></div></section>{self.cta(d)}'''
-        self.page(n["title"] + "_能华机电", n["desc"], f'/news/{n["slug"]}.html', body, d, active="news",
-                  extra=f'''<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"NewsArticle","headline":n["title"],"description":n["desc"],"datePublished":n["date"],"author":{"@type":"Organization","name":p["name"]},"publisher":{"@type":"Organization","name":p["name"]}},ensure_ascii=False)}</script>''')
+        npath = f'/news/{n["slug"]}.html'
+        nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":n["title"],"description":n["desc"],
+               "datePublished":n["date"],"dateModified":n["date"],"articleSection":cat,
+               "mainEntityOfPage":{"@type":"WebPage","@id":self.D+npath},"inLanguage":"zh-CN","isAccessibleForFree":True,
+               "image":[self.D+"/assets/img/products/"+n["img"]],
+               "author":{"@type":"Organization","name":p["name"],"url":self.D+"/"},
+               "publisher":{"@type":"Organization","name":p["name"],"logo":{"@type":"ImageObject","url":self.D+"/assets/img/logo.svg"}}}
+        if rels:
+            nld["relatedLink"] = [self.D+"/news/"+x["slug"]+".html" for x in rels[:4]]
+        self.page(n["title"] + "_能华机电", n["desc"], npath, body, d, active="news",
+                  extra=f'<script type="application/ld+json">{json.dumps(nld,ensure_ascii=False)}</script>'
+                        f'<script type="application/ld+json">{self.crumb_ld(crumb, npath)}</script>')
 
     # ---------- 关于/联系/404 ----------
     def build_about(self):
@@ -587,7 +738,7 @@ class Site:
         std = "".join(f"<li>{E(x)}</li>" for x in p["standards"])
         kpi = "".join(f'<div style="background:#F5F7FA"><b style="color:var(--navy)">{k[0]}</b><small style="color:var(--gray)">{k[1]}</small></div>' for k in p["kpis"])
         caps = "".join(f'<div class="f-item"><span class="num">0{n+1}</span><h3>{E(a)}</h3><p>{E(b)}</p></div>' for n, (a, b) in enumerate(p["capabilities"]))
-        body = self.page_hero(p["about_page_h"], p["about_page_p"], "p8.png", [("首页", "index.html"), ("关于我们", None)], ["济南", p["brand_kw"], "源头厂家"]) + f'''
+        body = self.page_hero(p["about_page_h"], p["about_page_p"], "p8.webp", [("首页", "index.html"), ("关于我们", None)], ["济南", p["brand_kw"], "源头厂家"]) + f'''
 <section class="sec"><div class="wrap"><div class="about-grid">
   <div><h2 style="margin-top:0">{p["about_page_h2"]}</h2>
     {"".join(f"<p>{E(x)}</p>" for x in p["about_paras"])}
@@ -601,7 +752,7 @@ class Site:
 
     def build_contact(self):
         p = self.p
-        body = self.page_hero("联系我们", "电话、微信、邮箱任选；提交功率、电压等级与现场条件，24 小时内给出选型建议。", "p13.png",
+        body = self.page_hero("联系我们", "电话、微信、邮箱任选；提交功率、电压等级与现场条件，24 小时内给出选型建议。", "p13.webp",
                               [("首页", "index.html"), ("联系我们", None)], ["24h 响应"]) + f'''
 <section class="sec"><div class="wrap"><div class="two-col">
   <div class="prose"><h2 style="margin-top:0">在线询盘</h2>
@@ -738,7 +889,7 @@ class Site:
 <p style="margin-top:12px"><a class="btn" href="contact.html">Send an inquiry →</a></p></div></section>'''
         en_page("/en/index.html", p["en_title"], p["en_desc"], body, "index")
 
-        body = f'''<section class="page-hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a><span>/</span><em style="color:#fff">Products</em></div><h1>Products</h1><p>Ground tethered power supplies (DC 0-2000V) and airborne DC-DC modules (DC 0-1000V) for tethered UAVs.</p></div><div class="ph-img"><img src="../assets/img/products/p19.png" alt="Ground tethered power supply"></div></div></section>
+        body = f'''<section class="page-hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a><span>/</span><em style="color:#fff">Products</em></div><h1>Products</h1><p>Ground tethered power supplies (DC 0-2000V) and airborne DC-DC modules (DC 0-1000V) for tethered UAVs.</p></div><div class="ph-img"><img src="../assets/img/products/p19.webp" alt="Ground tethered power supply"></div></div></section>
 <section class="sec"><div class="wrap"><div class="p-grid">{"".join(card(x) for x in p["products"])}</div></div></section>'''
         en_page("/en/products.html", "Tethered UAV Power Products | Ground 0-2000V · Airborne 0-1000V — Nenghua", "Ground tethered power supplies 800/1000/1500/2000V and airborne DC-DC modules 48-1000V for tethered UAVs. Factory direct, OEM/ODM.", body, "products")
 
@@ -751,7 +902,7 @@ class Site:
 <p style="margin-top:18px"><a class="btn" href="contact.html">Request a quote →</a></p></div></section>'''
             en_page(f"/en/{l['key']}.html", l["en_name"] + " Manufacturer | Nenghua", l["en_brief"], en_body, l["key"])
 
-        cbody = f'''<section class="page-hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a><span>/</span><em style="color:#fff">Contact</em></div><h1>Contact us</h1><p>Send take-off weight, operating height, payload power and battery series — we reply within 24 hours.</p></div><div class="ph-img"><img src="../assets/img/products/p13.png" alt="Ground tethered power supply"></div></div></section>
+        cbody = f'''<section class="page-hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a><span>/</span><em style="color:#fff">Contact</em></div><h1>Contact us</h1><p>Send take-off weight, operating height, payload power and battery series — we reply within 24 hours.</p></div><div class="ph-img"><img src="../assets/img/products/p13.webp" alt="Ground tethered power supply"></div></div></section>
 <section class="sec"><div class="wrap"><div class="two-col"><div class="prose">
 <h2 style="margin-top:0">Company</h2><table class="tb"><tr><th>Company</th><td>{p["name_en"]}</td></tr><tr><th>Address</th><td>Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone, Jinan, Shandong, China</td></tr>
 <tr><th>Tel</th><td>+86 531 6868 4888</td></tr><tr><th>Mobile / WeChat / WhatsApp</th><td>+86 187 6644 6695</td></tr><tr><th>Email</th><td><a href="mailto:{p["email"]}" style="color:var(--blue)">{p["email"]}</a></td></tr></table>
@@ -770,8 +921,12 @@ class Site:
             "/* 无人机系留电源站主题 */\n:root{--brand:#0A2B5C;--brand-2:#1657B8;--accent:#E8752A;}\n")
         os.makedirs(os.path.join(dst, "products"), exist_ok=True)
         for f in os.listdir(src):
-            if f.endswith(".png"):
+            if f.endswith(".webp"):
                 shutil.copy(os.path.join(src, f), os.path.join(dst, "products", f))
+        # 清理历史遗留 PNG（已统一转 WebP，避免默认旧图与新引用并存）
+        for f in os.listdir(os.path.join(dst, "products")):
+            if f.endswith(".png"):
+                os.remove(os.path.join(dst, "products", f))
         for f in ("qr-wechat.jpg", "favicon.svg", "logo.svg", "og.jpg"):
             s = os.path.join(BASE, "src_img", f) if os.path.exists(os.path.join(BASE, "src_img", f)) else os.path.join(BASE, "assets", f)
             if os.path.exists(s):
@@ -797,6 +952,8 @@ class Site:
         paths += [("/en/index.html", "0.7"), ("/en/products.html", "0.6")]
         paths += [(f'/en/{l["key"]}.html', "0.6") for l in p["lines"]]
         paths += [("/en/contact.html", "0.6")]
+        paths += [(f'/news/cat/{k}.html', "0.6") for k, _ in CATS]
+        paths += [("/sitemap.html", "0.3")]
         npages, _ = self.news_pages()
         paths += [(f'/news/page/{k}.html', "0.3") for k in range(2, npages + 1)]
         paths += [(f'/news/{n["slug"]}.html', "0.6") for n in p["news"]]
@@ -973,12 +1130,14 @@ AI Index: {self.D}/ai-index.json （分片索引 ai-index-N.json，每片 {SHARD
         self.build_case_list()
         for c in self.p["cases"]:
             self.build_case_detail(c)
+        self.build_cat_hubs()
         self.build_news_list()
         for n in self.p["news"]:
             self.build_news_detail(n)
         self.build_about()
         self.build_contact()
         self.build_404()
+        self.build_sitemap_page()
         self.build_en()
         self.sitemap_files()
         n = sum(1 for root, _, fs in os.walk(self.dir) for f in fs if f.endswith(".html"))

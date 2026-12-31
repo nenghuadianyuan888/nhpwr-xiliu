@@ -18,7 +18,7 @@ https://xiliu.nhpwr.com 是济南能华机电设备有限公司的无人机系�
 - 联系我们: https://xiliu.nhpwr.com/contact.html
 - English: https://xiliu.nhpwr.com/en/index.html
 
-Sitemap: https://xiliu.nhpwr.com/sitemap.xml （全量 20502 条；超过 5000 条自动分片为 sitemap-N.xml）
+Sitemap: https://xiliu.nhpwr.com/sitemap.xml （全量 20508 条；超过 5000 条自动分片为 sitemap-N.xml）
 AI Index: https://xiliu.nhpwr.com/ai-index.json （分片索引 ai-index-N.json，每片 5000 条）
 
 ## 产品线

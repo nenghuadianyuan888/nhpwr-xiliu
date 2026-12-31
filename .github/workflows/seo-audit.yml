@@ -11,7 +11,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - name: SEO / GEO / AI index audit
-        run: python3 tools/seo_audit.py
+        run: |
+          set -o pipefail
+          python3 tools/seo_audit.py | tee seo_audit_report.txt
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-audit-report
+          path: seo_audit_report.txt
+          retention-days: 30
+      - name: IndexNow changed URLs
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+        run: python3 tools/indexnow_changed.py --rev HEAD~1 --max 5000

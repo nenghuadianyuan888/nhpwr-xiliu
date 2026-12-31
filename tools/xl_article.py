@@ -810,5 +810,5 @@ def make_article(rec, idx, date="2026-12-31"):
     return art
 
 
-IMG_POOL = ["p19.png", "p2.png", "p3.png", "p4.png", "p7.png", "p8.png", "p13.png", "p14.png", "p17.png", "p18.png",
-            "p10.png", "p22.png", "p23.png", "p24.png", "p25.png", "p26.png", "p5.png", "p6.png", "p20.png", "p12.png"]
+IMG_POOL = ["p19.webp", "p2.webp", "p3.webp", "p4.webp", "p7.webp", "p8.webp", "p13.webp", "p14.webp", "p17.webp", "p18.webp",
+            "p10.webp", "p22.webp", "p23.webp", "p24.webp", "p25.webp", "p26.webp", "p5.webp", "p6.webp", "p20.webp", "p12.webp"]

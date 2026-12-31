@@ -17,8 +17,8 @@ def load(name, default=None):
 def save(name, obj):
     json.dump(obj, open(os.path.join(TOOLS, name), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-IMGS = ["p19.png", "p2.png", "p3.png", "p4.png", "p7.png", "p8.png", "p13.png", "p14.png", "p17.png", "p18.png",
-        "p10.png", "p22.png", "p23.png", "p24.png", "p25.png", "p26.png", "p5.png", "p6.png", "p20.png", "p12.png"]
+IMGS = ["p19.webp", "p2.webp", "p3.webp", "p4.webp", "p7.webp", "p8.webp", "p13.webp", "p14.webp", "p17.webp", "p18.webp",
+        "p10.webp", "p22.webp", "p23.webp", "p24.webp", "p25.webp", "p26.webp", "p5.webp", "p6.webp", "p20.webp", "p12.webp"]
 
 SUBJECTS = [
     ("系留无人机电源", "地面 DC 0–2000V / 机载 DC 0–1000V", "地面+机载成套配置", "3–60kW"),

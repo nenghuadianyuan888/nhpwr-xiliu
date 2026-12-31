@@ -3,7 +3,7 @@
  "name": "济南能华机电设备有限公司",
  "topic": "系留电源",
  "updated": "2026-12-31",
- "total": 20502,
+ "total": 20508,
  "shard_size": 5000,
  "shards": [
   {
@@ -29,7 +29,7 @@
   {
    "file": "ai-index-5.json",
    "url": "https://xiliu.nhpwr.com/ai-index-5.json",
-   "count": 502
+   "count": 508
   }
  ],
  "note": "全量页面索引按每片 5000 条分片，见 shards 列表（每片文件含 pages 数组：url/title/type）",
