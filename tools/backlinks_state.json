@@ -12,7 +12,7 @@
   "fails": 0
  },
  "Zearches": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -20,8 +20,8 @@
    "status": "error"
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "Jayde (Free listing)": {
   "last_date": "2027-01-01",
@@ -48,19 +48,19 @@
   "fails": 0
  },
  "morefunz.com (auto)": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
-   "ok": false,
+   "ok": true,
    "code": 200,
-   "final": "https://morefunz.com/submit-url",
+   "final": "https://morefunz.com/",
    "status": null
   },
-  "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "ok_count": 1,
+  "try_count": 3,
+  "fails": 0
  },
  "ChipJourney": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
    "code": 200,
@@ -68,8 +68,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "ellysdirectory.com (auto)": {
   "last_date": "2026-12-31",
@@ -84,11 +84,81 @@
   "fails": 0
  },
  "gainweb.org (auto)": {
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
    "code": 200,
    "final": "https://gainweb.org/submit.php",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 2,
+  "fails": 2
+ },
+ "cawebdir.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.cawebdir.com/submit?sent=1",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "linkvertex.com": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.linkvertex.com/submit-a-link/",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "britainbusinessdirectory.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.britainbusinessdirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "waildworld.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://waildworld.com/",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "aiagents.org (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP 400 {\"error\":\"Invalid JSON\"}"
+  },
+  "ok_count": 0,
+  "try_count": 1,
+  "fails": 1
+ },
+ "pithmark.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://pithmark.com/submit?error=rejected",
    "status": null
   },
   "ok_count": 0,

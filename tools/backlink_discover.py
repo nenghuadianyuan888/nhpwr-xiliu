@@ -36,7 +36,18 @@ SEEDS = [
     "https://www.directorycritic.com/seo-directory-list.html",
     "https://www.directorycritic.com/deep-links-directory-list.html",
     "https://www.rgbwebtech.com/seo-checklist/tag/list-of-free-directory-submission-sites-for-seo",
+    "https://bloghints.com/free-directory-list.php",
+    "https://bloghints.com/instant-approval-directory-list.php",
+    "https://bloghints.com/article-directory-sites-list.php",
+    "https://courseunbox.com/blogs/list-of-free-directory-submission-websites",
+    "https://seosandwitch.com/high-domain-authority-directory-submission-sites/",
+    "https://www.completeconnection.ca/search-engine-submission-sites-list/",
+    "https://backlinkbot.ai/blog/directory-submission-sites",
+    "https://submitator.com/blog/directory-submission-sites",
 ]
+BARE_RE = re.compile(
+    r"(?<![\w./@-])((?:[a-z0-9][a-z0-9-]{0,40}\.)+(?:com|org|net|info|io|co|de|uk|us|biz|cc|me|it|fr|br|in|nl|pl|ru|jp|cn|eu|ca|se|es|ch|at|dk|no|fi|cz|to|xyz|top|site|online|pro|name|tv))(?=[\s<|,)\"\']|$)",
+    re.I)
 SEED_LIMIT = 120          # 每个种子页最多取多少外链候选
 SKIP_HOST_RE = re.compile(
     r"(google|gstatic|facebook|twitter|x\.com|youtube|linkedin|instagram|yelp|foursquare|wikipedia|bing|"
@@ -361,6 +372,14 @@ def seed_candidates(seeds):
             lp.feed(html)
         except Exception:
             pass
+        for m in BARE_RE.finditer(html):
+            d = m.group(1).lower()
+            if d.startswith("www."):
+                d = d[4:]
+            if "." not in d or SKIP_HOST_RE.search(d) or d in seen:
+                continue
+            seen.add(d)
+            out.append(d)
         n = 0
         for href, _ in lp.links:
             if not href or not href.startswith(("http://", "https://")):

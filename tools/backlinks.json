@@ -75,25 +75,28 @@
   "name": "morefunz.com (auto)",
   "type": "token",
   "page": "https://morefunz.com/submit-url",
-  "post": "https://morefunz.com/submit-url",
+  "post": "https://morefunz.com/",
   "fields": {
-   "site": "$url",
-   "siteurl": "$url",
-   "siteml": "",
-   "phone": "+86-531-68684888",
-   "name": "$name",
-   "email": "$email",
+   "sitenm": "$name",
+   "urlsite": "$url",
+   "description": "$desc",
    "cat1": "/business/",
    "cat2": "",
    "cat3": "",
-   "description": "$desc",
+   "siteml": "$email",
+   "phone": "+86-531-68684888",
    "address": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-Tech Zone, Jinan, Shandong, China",
-   "ext": "",
-   "mess": ""
+   "ext": "24/7",
+   "name": "Nenghua Power",
+   "email": "$email",
+   "mess": "",
+   "seluri": "",
+   "load": "7.5",
+   "privacy": "on",
+   "act": "send"
   },
   "cooldown_days": 7,
-  "auto": true,
-  "added": "2027-01-01"
+  "auto": true
  },
  {
   "name": "ChipJourney",
@@ -155,5 +158,117 @@
   "cooldown_days": 7,
   "auto": true,
   "added": "2026-12-31"
+ },
+ {
+  "name": "cawebdir.com",
+  "type": "token",
+  "page": "https://www.cawebdir.com/submit",
+  "post": "https://www.cawebdir.com/submit",
+  "fields": {
+   "Form.Name": "$name",
+   "Form.Address": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-Tech Zone",
+   "Form.City": "Jinan",
+   "Form.PostalCode": "250101",
+   "Form.Phone": "+86-531-68684888",
+   "Form.Website": "$url",
+   "Form.Email": "$email",
+   "YourName": "Nenghua Power",
+   "YourEmail": "$email",
+   "Form.Description": "$desc",
+   "Form.Category": "manufacturing-industrial",
+   "Form.Province": "",
+   "Relation": "owner"
+  },
+  "cooldown_days": 30
+ },
+ {
+  "name": "linkvertex.com",
+  "type": "simple",
+  "page": "https://www.linkvertex.com/submit-a-link/",
+  "post": "https://www.linkvertex.com/submit-a-link/",
+  "fields": {
+   "linkvertex-listing-title": "$title",
+   "linkvertex-listing-website-url": "$url",
+   "linkvertex-listing-your-name": "Nenghua Power",
+   "linkvertex-listing-description": "$desc",
+   "linkvertex-listing-category": "12"
+  },
+  "cooldown_days": 30
+ },
+ {
+  "name": "britainbusinessdirectory.com (auto)",
+  "type": "simple",
+  "page": "https://www.britainbusinessdirectory.com/submit.php",
+  "post": "https://www.britainbusinessdirectory.com/submit.php",
+  "fields": {
+   "TITLE": "$title",
+   "URL": "$url",
+   "DESCRIPTION_limit": "$desc",
+   "META_KEYWORDS": "",
+   "META_DESCRIPTION_limit": "$desc",
+   "OWNER_NAME": "",
+   "OWNER_EMAIL": "$email",
+   "RECPR_URL": "",
+   "DESCRIPTION": "$desc",
+   "META_DESCRIPTION": "$desc",
+   "RECPR_TEXT": "$desc",
+   "CATEGORY_ID": "420"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "waildworld.com (auto)",
+  "type": "token",
+  "page": "https://waildworld.com/",
+  "post": "https://waildworld.com/index",
+  "fields": {
+   "title": "$title",
+   "url": "$url",
+   "name": "$name",
+   "email": "$email",
+   "desc": "$desc",
+   "message": "$desc"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "aiagents.org (auto)",
+  "type": "token",
+  "page": "https://aiagents.org/submit",
+  "post": "https://aiagents.org/api/submit",
+  "fields": {
+   "name": "$name",
+   "website": "$url",
+   "otherTask": "",
+   "email": "$email",
+   "oneLiner": "",
+   "fromMaker": "",
+   "ownership": "",
+   "makerMethod": ""
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "pithmark.com (auto)",
+  "type": "token",
+  "page": "https://pithmark.com/submit",
+  "post": "https://pithmark.com/api/submissions",
+  "fields": {
+   "name": "$name",
+   "url": "$url",
+   "email": "$email",
+   "website": "$url",
+   "description": "$desc",
+   "category": "services"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
  }
 ]

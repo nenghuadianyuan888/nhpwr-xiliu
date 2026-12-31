@@ -1866,6 +1866,7947 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "https://www.music-movies-download.com/"
+  },
+  "ahrefs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "addirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "lacartes.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "branchenbuchdeutschland.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articleside.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "stadtbranchenbuch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "grotal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "seodirectoryworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "deutscheseiten.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "knowledgepublisher.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "unionofdirectories.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "bing-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "leonardo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "allsoldier.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "suchnase.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "123achei.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "pagesjaunes.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "directorytogoto.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "minds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "familydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "solarxlist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yelloyello.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bravenet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "citymaildirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "businessfreedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yoursite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "philippinesdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "domainnamesseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yelu.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "localfrog.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "businessnsw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cargo.site": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directorycloud.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tomtom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.sg": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "addonbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "lecktronix.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "activewebdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "placereference.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "elocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "plurk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "reddit-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "yplocal.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "localwall.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "contently.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "edgetrans.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ifidir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "trueen.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "iformative.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "agfg.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "wakelet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "maharashtrabusinesspages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "cciwa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "odp.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "andoo.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "lawbracket.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "expressbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesneed.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "local.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "elearningindustry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "harddirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directory4.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "atrapalo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "skaffe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "speakerdeck.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "go2article.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "infobel.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tradesights.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mouthshut.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "fandom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "directory5.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ufindus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "indiaontrade.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "thalesdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "rdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "thearticlesdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "vyaparworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ctidirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hackster.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "justlink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "jantareview.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "biznet-us.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "idahoindex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "direct-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "vocal.media": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlecity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dnb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "redirectplus.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "activdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "kansasmissouridirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "wikidot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "curlie.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "onlinedirectories.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "itch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bingplaces.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ezilon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "sonicrun.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "us.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "brownbook.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ezlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "manta.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "merchantcircle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "cybo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nicelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "showmelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "whitepages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "superpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "chamberofcommerce.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "locanto.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "citysearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "oodle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "storeboard.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dexknows.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "citysquares.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowbook.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tupalo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yalwa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowbot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "salesspider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "n49.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "iglobal.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "fonolive.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "geebo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "adlandpro.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hub.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "enrollbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "2findlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ibegin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "uscity.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "golocal247.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "fyple.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "find-us-here.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "callupcontact.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "akama.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zipleaf.us": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "igotbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bizbangboom.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bizidex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "h1ad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bizmakersamerica.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "misterwhat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ziplocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "alternativeto.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "betalist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "g2.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "capterra.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sourceforge.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "stackshare.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "f6s.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "startupranking.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "getapp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "softwareadvice.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "trustradius.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "slant.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "softwaresuggest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gust.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "saasworthy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "crozdesk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ventureradar.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "killerstartups.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "launchingnext.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "startupbase.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "betapage.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "clutch.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "goodfirms.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sortlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "designrush.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "techbehemoths.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gartner.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "owler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "upcity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "expertise.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "themanifest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "featuredcustomers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "topdevelopers.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "blogarama.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bloglovin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "pearltrees.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "apsense.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "justia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "avvo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "lawyers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "martindale.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "webmd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "healthgrades.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "vitals.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ratemds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "zillow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "realtor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "redfin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "trulia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "apartments.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "loopnet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "angi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "homestars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "thervo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "styleseat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "booksy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "autotrader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cargurus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "edmunds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dealerrater.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "repairpal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "theknot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "weddingwire.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zola.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "zomato.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "allmenus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "restaurantji.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "niche.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "greatschools.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "wallethub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "clearsurance.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "charitynavigator.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "guidestar.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "greatnonprofits.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dribbble.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bringfido.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "thomasnet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "globalspec.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "industrynet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zoominfo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "consumeraffairs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sitejabber.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "resellerratings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "americantowns.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "kompass.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "europages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "go4worldbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tradeford.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "classifiedads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "adpost.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "justdial.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indiamart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sulekha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tradeindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "exportersindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "clickindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowpages.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "webindia123.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "fundoodata.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indianyellowpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "india9.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "truelocal.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "localsearch.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "startlocal.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "wordofmouth.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dlook.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "whitepages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "aussieweb.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "pinkpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yell.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "192.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "freeindex.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "thomsonlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "scoot.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-uk.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "touchlocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "approvedbusiness.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "canada411.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "411.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "canpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-canada.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "profilecanada.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "find-open.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "canadianbusinessdirectory.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dasoertliche.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gelbeseiten.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "meinestadt.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "11880.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "goyellow.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-locale.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "paginegialle.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-italia.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "paginasamarillas.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "qdq.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "detelefoongids.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "telefoonboek.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pai.pt": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "goldenpages.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nzs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowpages.ae": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "connect.ae": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "dubaiyellowpagesonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "streetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bizcommunity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "brabys.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "example.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "wa.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "inventoapps.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "topentry.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "edom.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "addtobookmarks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "jayde.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "techcrunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "startupfa.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "smollaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "theresanaiforthat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "theorg.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "launchllama.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tinylaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "trustmrr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "open-launch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dailypings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sumodir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tiptoehq.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "marketingdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "momsdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "diolead.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "asklaila.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "pissedconsumer.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "citylocalpro.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "checkatrade.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yelp.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "uksmallbusinessdirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yelp.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "financesonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "technologyadvice.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "getlatka.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "growjo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "selecthub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "softwareworld.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "findstack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "spotsaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "serchen.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tekpon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "saasgenius.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ycombinator.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "geekwire.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "e27.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "peerlist.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "fazier.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "startupstash.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "startupbuffer.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "techpluto.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "10words.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "devpages.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "indiehustles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "joinly.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "postmake.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tinystartups.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "toolfinder.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "futurepedia.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "aitooltrek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "aitoptools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "toolsnocode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "toolsfine.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "grubhub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "happycow.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "archinect.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "thebluebook.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gmpg.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "houzz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "thumbtack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "findlaw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zocdoc.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "entireweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "joeant.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "abc-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "alive-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "9sites.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "highrankdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "submissionwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "directory6.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "global-weblinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "linkpedia.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "onlinewebmarks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "submission4u.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "freewebsubmission.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directoryempire.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directorycritic.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tkseo.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "releasewire.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "submitexpress.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "target-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ontoplist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "avivadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "bloggernity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "activesearchresults.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "acedirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "websquash.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "free-weblink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "familyfriendlysites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bloghints.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "scoop.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "slashdot.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "digg.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dropmark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bibsonomy.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mix.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "instapaper.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "raindrop.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "diigo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "start.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "metafilter.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "papaly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bookmax.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "suite101.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pr3-articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "digitalmarketingdeal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gab.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "linksef.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "homedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "victorianchamber.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "infoserve.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webworldindex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "eposcr.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gateuk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ecobluedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "serviceseeking.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "fresnobusinesses.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "theodysseyonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesmaker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "myhuckleberry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "localbiznetwork.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ncrcities.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ask-dir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bizin.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "informationcrawler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gazettelive.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "typepad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "americasbest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yourarticles.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gsfinder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "helium.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "addgoodsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "bizpages.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "freeonlinesubmitdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "10directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "littlewebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webnode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "searchitfast.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "business-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articleusa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "alignable.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-france.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "infobarrel.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "aweblist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "kennstdueinen.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bostonbusinesspage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "besttopdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "bluebook-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gostartups.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "xing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directory-pages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pressreleasepost.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "robolinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "joomag.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "poordirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "lawyerlocate.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "breaie.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articleted.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "gujaratdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "118712.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "orapages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "list.ly": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yellowmap.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "business-directory.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "backpagedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yelp.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "businesslistingplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "business2community.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "prolink-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "aboutus.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "smoothdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "isedb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "prolinkdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "pbworks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "myseodirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "codementor.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "adnify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linkopedia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "qualitylinksdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "enetget.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pressbooks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "health210.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "lookupcanadian.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "datadriveninvestor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "fenixdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "relevantdirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "truthinx.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pharos-search.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "kizex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "punnaka.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "europages.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "researchgate.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zordis.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "manageo.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "chamber.nyc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dzone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "indiaaclick.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "suggest-link.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ratemyarea.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "misterwhat.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cityinsider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "evancarmichael.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "royaldirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "avidlocals.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "splashdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "submitmybusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "clickblue.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "globaldir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indonesiayp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "u-hits.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "foundlocally.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tealfeed.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pr3plus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "metriteweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "gitconnected.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mhurley.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "harddirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "irelandyp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bigwigbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "greenydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "travelblog.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "greatarticles.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "appointdistributors.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "csslight.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hackernoon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "freeseolink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "justadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "websites.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "d-i-r.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dicedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "simple-link.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pressreleasepedia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "homeadvisorpros.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bestdirectory4you.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bizzduniya.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "goaldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "smartguy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "webarticleservices.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dailyees.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "issuu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hotdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesfactory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "alive2directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "spoke.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "grimsbytelegraph.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yumpu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "geeksarticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "kinja.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "uklinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "upsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yellow.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bearblog.dev": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webguiding.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "submitlocalbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hipages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "118information.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pagesjaunes.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "pharaohstransportation.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "local.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "businesschamberqld.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "boredpanda.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "chicagointernetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "asklink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "localdirectory.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "businessnetwork.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "calameo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "deeperlinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "maxlinks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "a2zdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "place123.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "elenco-aziende.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pen.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "newwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "justpaste.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "canadaone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dirjournal.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ibuyem.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "agentlocal.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dir.cx": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "penzu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "cawebdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "probed_reuse",
+   "src": "shared_ledger"
+  },
+  "deviantart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "freelinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directory10.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ilink.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "lawserviceproviders.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "qkeen.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "sooperarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "marketlocation.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "eklablog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indiabook.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "smore.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlescad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bestoftheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "huntbiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "misterwhat.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "citymapia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ezinemark.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "inyectronicawc.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directory9.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ubicome.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indiaonline.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bakeca.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "alivedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "sanantonio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesforwebsite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "topbest27.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "mysheriff.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "freecodecamp.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linksider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linksdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "toptendir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "vcsdata.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "infoline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bestplumbers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "websavvy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "alabamaindex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "411freedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "freelistingindia.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "goodmenproject.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "openarticlesubmission.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "businessbooky.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "goodreads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "freeweblink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "italianweb.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "mathi.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "quicklinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "groovy-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "fyple.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "twoday.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "reliancedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "globalarticlefinder.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "99business.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "nextbizthing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "link-man.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "jimyellowpages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "academia.edu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ffacat.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "seowebdir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "singapore-companies-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webflow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articlessubmissionservice.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex-bedrijvengids.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "searchdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "abstractdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "kekanto.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "goodwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dc2net.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "pressreleasepost.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "jimdo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "clicksordirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "yasni.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "lasvegasbusinessdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesnatch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "heydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "azure-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "guis.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "opiname.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "interesting-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "listaempresas.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bunity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "superpages.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "1businessworld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "simple-directory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "globalproducer.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "newsbreak.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "welcomelinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "exampledir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yelp.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "localbusinessguide.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "businesslist.nz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bukisa.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sublimelink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pinbud.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "livejournal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "searchdomainhere.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "yepplocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "addyp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "acedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "plymouthherald.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "encontrasp.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "postach.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "lokaleauskunft.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "canlinks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "daily.dev": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "link-bag.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "relateddirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ailoq.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "linkvertex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "probed_reuse",
+   "src": "shared_ledger"
+  },
+  "provenexpert.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "europages.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "selfgrowth.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "gamelinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ilocatelocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "rateitall.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "site123.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "anotepad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "thecitydirect.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "emyspot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "populardirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "australianplanet.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "123articleonline.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "neustarlocaleze.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "epageindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "feather.so": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directorydirect.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "uk-local-search.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "the-web-directory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dragondirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "forglobal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "svbtle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesreader.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "turbify.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "indiabusinessguide.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "communitywalk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ghost.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linkwindfall.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "voozici.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "worldhot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bobresources.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "fruity-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "sgpbusiness.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tradingview.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articleabode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "usdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dealerbaba.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "netmums.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "croozi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "gumroad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nationdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "link-boy.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "business.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "webphilippines.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bizlist.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "olarex.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "siccode.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ucoz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "scrubtheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "azoos.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articleestates.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "justyellowpage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nottinghampost.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "homebiztools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "prsl.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "one-sublime-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "whitepages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bizwiki.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "coles-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "smallbizpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webstarts.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articledirectoryzone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "isnare.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "adbritedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "botw.org.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlerich.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "brownedgedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "speedylocal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "gps-data-team.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yola.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "fillyourarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "derbytelegraph.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "keepandshare.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "thetusker.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "aitoolsdirectory.vip": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "leicestermercury.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "britaine.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "johnnylist.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "here.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "11890.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pages24.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mataroa.blog": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "vipweblinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "liverpoolecho.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "increasedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "alivelinks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "thebestof.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "40billion.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sitedirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dueclix.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "over-blog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "lemon-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yelp.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "buzzle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "datelinks.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "timesbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "elitedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "telegra.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ecodir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "localsearch.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "justanotherdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "trepup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mastersite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dirbz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "publish0x.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "zipleaf.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "losangeles.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tsection.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "tupalo.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "my.id": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "allo-commercants.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "rakcha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "wayry.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "seekingalpha.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "theomnibuzz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "maplandia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "chroniclelive.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "edublogs.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indiabizlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "atdw.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "redbook.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "slideshare.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlebiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "surfindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "misterwhat.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "citylocal.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "imseo.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "directory10.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "b2brazil.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "salir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "strikingly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pr4-articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "businessfinder.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "folkd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "linkshed.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "linknarrative.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "smartdir.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "web-beacon.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "businessconnect.directory": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "familydaysout.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "techgig.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlewipe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "acompio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nationaladvertisers.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "coodoeil.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ad-links.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "webbaniya.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "it2.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "xoron.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bis-project.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "sites-plus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "allestra.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "submitafreearticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "msmemart.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "linksurplus.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "smartseolink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "japanautopages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "a1articles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mybridge.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "earthlydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "getfreelisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "web-source.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "popularticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ideamarketers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "whodoyou.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "karosearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "articlecube.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gooddirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "blackandbluedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "snapmunk.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "goodlinksindia.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "seo-friend.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "pearsonnewspress.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dallas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "jigsy.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "submitbusinessdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "beegdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "lachamber.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articleslash.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "80245.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "aurora-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "standard.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "guiadeanuncios.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "118000.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ko-fi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "universaldirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "aquarius-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "link-ned.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "buckeyeads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "azurtrading.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "1directory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "monsterlinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "websitedir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "afunnydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "businessdirectoryphilippines.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "brighthub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "targetlink.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "smartdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "incrawler.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ecitybiz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "patch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "evernote.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "mediafiredirectlink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "yelu.sg": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directorycritic.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "addsera.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "apexdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "placestars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "elocal.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bcz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "apeopledirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "zeemaps.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "canadianplanet.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "customerthink.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "piratedirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "agreatertown.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "netinsert.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directory.express": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "prontoimprese.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "read.cash": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "write.as": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ziplocal.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "maharashtradirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cdnpages.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "doodlekit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linkate.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "futbollinker.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "photographerlistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ilocal.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "apontador.com.br": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sitepronews.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "uberant.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "memphis.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "citybyapp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "elephantjournal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sabusinesschamber.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "optimizedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "articlealley.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "nearbyme.co.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "fc2.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "linkboost.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "directory3.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "uhuw.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "indiarubberdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "the-free-directory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "wvis.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "sutori.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "telescope.ac": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dandb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indiafinder.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "geeksforgeeks.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "classdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bharathlisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "worldsiteindex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "athenelinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "piratedirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "expansiondirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "frommers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "thriveglobal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articlerockstars.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ibphub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "growthhackers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "italywebdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "bizinfe.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tagshub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "dbsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "gbgindonesia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "articlesjust4you.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hindustanyellowpages.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "cylex.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hive.blog": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bizify.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "cleangreendirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "goedbegin.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "chiff.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "phenomenalarticles.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "instructables.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "list-your-website.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bedirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "wowcity.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "bostoncatalog.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gravitydex.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bluesparkledirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "xomba.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directoryarchives.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "theonlinearticleplace.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "opendi.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dastelefonbuch.de": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "jouwweb.nl": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sublimedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "learnpick.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "bristolpost.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "gowwwlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "stokesentinel.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "seowebdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "ourbis.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "manifo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "ebay-dir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "listography.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "business-startpage.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ilinkr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "blogdir.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "fire-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "sitedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dublin24.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "seooptimizationdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "paklistings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "buymeacoffee.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "allydirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "hotfrog.ie": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "abqfind.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "primelinksdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "wattpad.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yocal.ph": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "codenewbie.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "angelsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "hulldailymail.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "directoryfaves.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "ilinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "poweredindia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "prlog.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "zipleaf.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "firstlinkonline.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "populardirectory.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "tupalo.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "all.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "submitdirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "rowma.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "purelocal.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "europages.fr": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "scribd.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "teletype.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "city-data.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "manchestereveningnews.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "linkforce.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tuugo.it": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "bloggalot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "slideserve.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "haryanaonline.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "intercambioseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "directory8.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tvtrip.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "axesor.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "syndirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "salespider.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "steemit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "uploadarticle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "flipsnack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "nicedir.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "unternehmensauskunft.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "indyapages.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "thefreewebsitedirectory.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sensis.com.au": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "techbullion.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "ezarticlesdb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "onlinehimachal.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "nashvillebusinesslisting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "consultants500.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "moonsunfavor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "tkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "brestlinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "domaining.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "sholay.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "fyple.co.uk": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "indexnow.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "naver.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "seznam.cz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "amfibi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "1-hit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "gigablast.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "whatuseek.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "anoox.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "splatsearch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "infotiger.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "directoryvault.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "manual_reuse",
+   "src": "shared_ledger"
+  },
+  "withgoogle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "dataset.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "dataset.name": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "tcf-media.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "tcf-no-media.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "directorydomain.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "r2.dev": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:dead_reuse",
+   "src": "shared_ledger"
+  },
+  "unavatar.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "subredditmarketing.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "xautodm.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "hearbuyers.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "beehiiv.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "uprankr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "yourwebsite.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "directoryname.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:blocked_reuse",
+   "src": "shared_ledger"
+  },
+  "yourstartup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form_reuse",
+   "src": "shared_ledger"
+  },
+  "canadadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "australiadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "ocsum.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "khersonrent.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "healthdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "financedir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "hostingtres.neobacklinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 404: Not Found"
+  },
+  "marketinghack4u.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "prdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "buzz4ai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "directorymaster.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "starsdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "vipdirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "thedirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "usadirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "simpledirectory.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "techdir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "legaldirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "escortlinkdirectory.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://escortlinkdirectory.info/"
+  },
+  "traveldir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://traveldir.com/"
+  },
+  "alltheweb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "indiadir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiadir.com/"
+  },
+  "localsites.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "ukdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ukdirectory.com/"
+  },
+  "ukinternetdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.ukinternetdirectory.net/submit.php"
+  },
+  "tools.launchllama.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://tools.launchllama.co/"
+  },
+  "fashionlistings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "generalshoppingdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "launchdirectories.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchdirectories.com/"
+  },
+  "freeinternetwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "alistdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://alistdirectory.com/listing-options/"
+  },
+  "aioseo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aioseo.com/"
+  },
+  "britainbusinessdirectory.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.britainbusinessdirectory.com/submit.php",
+   "home": "https://www.britainbusinessdirectory.com/",
+   "type": "simple"
+  },
+  "findermaster.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "gmawebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.gmawebdirectory.com/submit.php"
+  },
+  "ranaf.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "directoryseo.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 409: Conflict"
+  },
+  "marketingwebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.marketingwebdirectory.com/submit"
+  },
+  "gtm4wp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://gtm4wp.com/"
+  },
+  "splut.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "wallclassifieds.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "gtawebdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.gtawebdirectory.com/submit.php"
+  },
+  "asia-web-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "canadiandirectory.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.canadiandirectory.org/submit.php"
+  },
+  "advancedseodirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://advancedseodirectory.com/"
+  },
+  "marketinginternetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.marketinginternetdirectory.com/submit.php"
+  },
+  "anaximanderdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "search-group.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://search-group.com/submit/"
+  },
+  "nonar.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "qualityinternetdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.qualityinternetdirectory.com/submit.php"
+  },
+  "theseoking.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "directorybin.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://directorybin.com/listing-options/"
+  },
+  "alivelink.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://alivelink.org/"
+  },
+  "lifetimelinks.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "addlinkzfree.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://addlinkzfree.com/"
+  },
+  "weblister.com.ar": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://weblister.com.ar/"
+  },
+  "freedirectory-listings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://freedirectory-listings.org/submit-site/"
+  },
+  "bestbuydir.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "ask-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ask-directory.com/"
+  },
+  "ldmstudio.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ldmstudio.com/"
+  },
+  "busybits.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://busybits.com/"
+  },
+  "info-listings.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 500: Internal Server Error"
+  },
+  "hdvconnect.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hdvconnect.com/cgi-sys/suspendedpage.cgi"
+  },
+  "alistsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://alistsites.com/listing-options/"
+  },
+  "weddo.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "craigslistdirectory.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 509: Unknown"
+  },
+  "list-listings.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://list-listings.org/"
+  },
+  "skoobe.biz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.skoobe.biz/"
+  },
+  "viewfreeads.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "efficientdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://efficientdirectory.com/"
+  },
+  "textlinkdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.textlinkdirectory.com/"
+  },
+  "dir-submitter.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "relevantdirectories.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:timed out"
+  },
+  "hotld.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.buyersindex.com/"
+  },
+  "evolvingcritic.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://evolvingcritic.com/"
+  },
+  "a.dataset.name": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "b.dataset.info": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -2] Name or service not known>"
+  },
+  "appsource.microsoft.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "nextdoor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://nextdoor.com/"
+  },
+  "seosandwitch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://seosandwitch.com/ahrefs-vs-semrush-vs-ubersuggest/"
+  },
+  "trustpilot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "backlinkbot.beehiiv.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "tripadvisor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "launch.backlinkbot.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launch.backlinkbot.ai/submit"
+  },
+  "completeconnection.ca": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "ziyuan.baidu.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://ziyuan.baidu.com/?castk=LTE%3D"
+  },
+  "index.dodopayments.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://index.dodopayments.com/submit"
+  },
+  "news.ycombinator.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "saaspirate.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://saaspirate.com/submit-a-deal/"
+  },
+  "saaspo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saaspo.com/login?next=%2Fsubmit"
+  },
+  "aidirectori.es": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "noahinvest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "searchadvisor.naver.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://searchadvisor.naver.com/"
+  },
+  "businessgrape.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://businessgrape.com/"
+  },
+  "dealmyapp.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://dealmyapp.com/listings/ai-visibility-desk"
+  },
+  "apprater.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://apprater.net/add"
+  },
+  "mapquest.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.mapquest.com/"
+  },
+  "seewhatnewai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "search.seznam.cz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.seznam.cz/?clid=searchHP&cwtkn=di95fi83PDo0NTo7PD05NCM5PT8hL29lLzcvQj5ual80e1dIaz0vIS9_ZGkvNy8_bmtvaWg7PSBpbDg0IDlpbmkgNW47PCA4NGtub2xvbzs-NG8vcA"
+  },
+  "wellfound.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://wellfound.com/"
+  },
+  "aicpb.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.aicpb.com/submit"
+  },
+  "stremit.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "ctrlalt.cc": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "app.backlinkbot.ai": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://app.backlinkbot.ai/login?next=%2Fdashboard"
+  },
+  "ai-directory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://ai-directory.com/contact-us/"
+  },
+  "madewithreactjs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://madewithreactjs.com/"
+  },
+  "microlaunch.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://microlaunch.net/"
+  },
+  "zoipi.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://zoipi.com/submit"
+  },
+  "azn8.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://azn8.com/"
+  },
+  "best-ai.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://best-ai.org/"
+  },
+  "alternative.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://alternative.me/"
+  },
+  "shippibility.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://shippibility.com/"
+  },
+  "hunt0.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hunt0.com/submit"
+  },
+  "tooltrove.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://tooltrove.net/submit"
+  },
+  "websitehunt.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://www.websitehunt.co/"
+  },
+  "alterbase.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://alterbase.co/"
+  },
+  "dynamite-ai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://dynamite-ai.com/submit"
+  },
+  "aiindigo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aiindigo.com/submit"
+  },
+  "fivetaco.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://fivetaco.com/submit"
+  },
+  "weverlabs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://weverlabs.com/directory/submit/"
+  },
+  "thehackstack.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thehackstack.com/login"
+  },
+  "smartbiztools.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://smartbiztools.io/submit-tool/"
+  },
+  "develif.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://develif.com/add"
+  },
+  "rankinpublic.xyz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://rankinpublic.xyz/"
+  },
+  "101aitools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_title_field",
+   "submit": "https://101aitools.com/submit"
+  },
+  "findyoursaas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://findyoursaas.com/"
+  },
+  "linklowdown.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "aitoolscapital.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aitoolscapital.com/submit-tool/"
+  },
+  "aiagentsinfo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.aiagentsinfo.com/submit"
+  },
+  "quotaengine.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://quotaengine.com/list-your-app/"
+  },
+  "bufferapps.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://bufferapps.com/submit-product"
+  },
+  "thefreshbake.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://thefreshbake.com/submit"
+  },
+  "aiagentslive.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aiagentslive.com/agents/submit/1?locale=en-US"
+  },
+  "listicle.fulinlabs.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://listicle.fulinlabs.com/submit"
+  },
+  "saasrow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_title_field",
+   "submit": "https://saasrow.pwa.pit.world/submit"
+  },
+  "gotoolie.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://gotoolie.com/submit"
+  },
+  "featuredtool.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://featuredtool.com/"
+  },
+  "launchfree.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchfree.io/"
+  },
+  "aitoolsup.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://aitoolsup.com/submit-tool/"
+  },
+  "superlaun.ch": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.superlaun.ch/"
+  },
+  "postyourbuildideas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://postyourbuildideas.com/submit"
+  },
+  "tools-ai.online": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.tools-ai.online/submit-tool"
+  },
+  "sideprojects.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://sideprojects.net/login?next=/projects/submit"
+  },
+  "candevsdosomething.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "promoteproject.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.promoteproject.com/"
+  },
+  "todaylaunches.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://todaylaunches.com/"
+  },
+  "saasolution.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://saasolution.io/"
+  },
+  "aiatlasdictionary.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aiatlasdictionary.com/"
+  },
+  "leanvibe.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://leanvibe.io/"
+  },
+  "saasuji.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.saasuji.com/"
+  },
+  "appsandwebsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "waildworld.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "home": "https://waildworld.com/",
+   "submit": "https://waildworld.com/",
+   "type": "token"
+  },
+  "hub.dailyzaps.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hub.dailyzaps.com/submit"
+  },
+  "ignitae.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://ignitae.com/"
+  },
+  "launchmori.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://launchmori.com/account/new"
+  },
+  "pushmyproject.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://pushmyproject.com/submit"
+  },
+  "youmightnotneed.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://youmightnotneed.co/submit"
+  },
+  "digitalcreatorai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://digitalcreatorai.com/submit-a-tool/"
+  },
+  "indexall.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://indexall.io/submit/"
+  },
+  "aimyflow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aimyflow.com/en/submit"
+  },
+  "anavem.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "toolhunter.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.toolhunter.io/submit?plan=instant"
+  },
+  "slocco.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "aitogrow.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "earlyhound.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://earlyhound.com/submit?ref=header_nav"
+  },
+  "openupvote.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://openupvote.com/auth/login"
+  },
+  "businesstoolvault.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.businesstoolvault.com/submit/"
+  },
+  "freeai.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://freeai.me/submit"
+  },
+  "agents.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "intelligenttools.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "aitoolindex.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://aitoolindex.io/"
+  },
+  "agentscouthq.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://agentscouthq.com/submit.html"
+  },
+  "aioftheday.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "listedai.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://listedai.co/"
+  },
+  "nextgentools.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://nextgentools.me/"
+  },
+  "fewertools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://fewertools.com/submit/"
+  },
+  "citablehub.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://citablehub.com/"
+  },
+  "dujoor.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "seodatapulse.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://seodatapulse.com/submit/"
+  },
+  "asiolaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_title_field",
+   "submit": "https://asiolaunch.com/submit"
+  },
+  "superlaunch.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://superlaunch.io/submit"
+  },
+  "bytaskai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://bytaskai.com/submit/"
+  },
+  "productinspire.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://productinspire.com/product/submitator"
+  },
+  "tolsai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "ailistingo.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ailistingo.com/submit-tool/"
+  },
+  "humanornot.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "aiagents.org": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://aiagents.org/submit",
+   "home": "https://aiagents.org/",
+   "type": "token"
+  },
+  "aibirdview.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aibirdview.com/submit"
+  },
+  "vibecoderszone.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://vibecoderszone.com/auth/signin?callbackUrl=/promote/submit"
+  },
+  "openmakers.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://openmakers.io/"
+  },
+  "affirmostools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "aiproductshunt.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aiproductshunt.com/login"
+  },
+  "airightfit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://airightfit.com/submit/"
+  },
+  "thefreetoolsdirectory.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thefreetoolsdirectory.com/submit"
+  },
+  "knois.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://knois.com/"
+  },
+  "thistool.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://thistool.com/login.php?redirect=%2Fsubmit"
+  },
+  "toolpresence.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "aimarketly.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.aimarketly.com/submit"
+  },
+  "toolpromote.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "pithmark.com": {
+   "date": "2027-01-01",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://pithmark.com/submit",
+   "home": "https://pithmark.com/",
+   "type": "token"
+  },
+  "aitoolslist.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aitoolslist.io/"
+  },
+  "findtoolz.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://findtoolz.com/submit-tool/"
+  },
+  "aitoolpodium.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aitoolpodium.com/submit/"
+  },
+  "vibecodedit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://vibecodedit.com/"
+  },
+  "aitoolsfinderpro.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aitoolsfinderpro.com/submit"
+  },
+  "weeklylaunches.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://weeklylaunches.com/"
+  },
+  "aitoolbunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "projectpedia.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 503: Service Unavailable"
+  },
+  "hatchr.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://hatchr.in/"
+  },
+  "aipikr.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aipikr.com/submit"
+  },
+  "atno.io": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://atno.io/submit"
+  },
+  "aitoolsportal.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "boringinnovations.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://boringinnovations.com/submit/"
+  },
+  "toolhunting.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.toolhunting.com/submit"
+  },
+  "eliteaiappstore.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://eliteaiappstore.com/"
+  },
+  "aibox100.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://aibox100.com/"
+  },
+  "aitoolsnext.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://aitoolsnext.com/"
+  },
+  "aitoolspedia.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://aitoolspedia.com/"
+  },
+  "toolgrep.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://toolgrep.com/"
+  },
+  "discoverthetools.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://discoverthetools.com/submit-tool"
+  },
+  "fairtoolboard.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://fairtoolboard.com/"
+  },
+  "theleaderboard.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://theleaderboard.co/"
+  },
+  "indiedebut.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://indiedebut.com/"
+  },
+  "oksaas.co": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.oksaas.co/"
+  },
+  "linkrena.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://linkrena.com/"
   }
  }
 }

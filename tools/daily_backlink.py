@@ -63,7 +63,7 @@ def submit(t):
             tag = m.group(0)
             nm = re.search(r'name="([^"]+)"', tag)
             vl = re.search(r'value="([^"]*)"', tag)
-            if nm and vl:
+            if nm and vl and nm.group(1) not in post:
                 post[nm.group(1)] = vl.group(1)
     if t.get("type") == "rich":
         for k in ("full_description", "features", "audience", "use_case", "differentiator"):
