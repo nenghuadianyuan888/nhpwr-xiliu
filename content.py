@@ -1,18 +1,34 @@
 # -*- coding: utf-8 -*-
 """无人机地面系留电源官网内容包（xiliu.nhpwr.com）"""
-import json, os
+import json, os, gzip
 
 _BASE = os.path.dirname(os.path.abspath(__file__))
 
 
+def _bulk_news():
+    """tools/archive/news-XX.json.gz：扩词批量生成的万篇归档（按分片文件名顺序合并）。"""
+    d = os.path.join(_BASE, "tools", "archive")
+    out = []
+    if os.path.isdir(d):
+        for fn in sorted(os.listdir(d)):
+            if fn.startswith("news-") and fn.endswith(".json.gz"):
+                try:
+                    with gzip.open(os.path.join(d, fn), "rt", encoding="utf-8") as f:
+                        out.extend(json.load(f))
+                except Exception as e:
+                    print("archive load fail:", fn, e)
+    return out
+
+
 def _extra_news():
     f = os.path.join(_BASE, "tools", "extra_news.json")
+    daily = []
     if os.path.exists(f):
         try:
-            return json.load(open(f, encoding="utf-8"))
+            daily = json.load(open(f, encoding="utf-8"))
         except Exception:
-            return []
-    return []
+            daily = []
+    return _bulk_news() + daily
 
 
 def _extra_products():

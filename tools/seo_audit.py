@@ -115,9 +115,29 @@ for f in pages:
             if tr not in html_set:
                 errors.append(f"{r}: 内链不在页面集 {href}")
 
-# 4. sitemap
-sm = read(os.path.join(DOCS, "sitemap.xml"))
-locs = set(re.findall(r"<loc>(.*?)</loc>", sm))
+# 4. sitemap（支持单文件 urlset 与 sitemapindex 分片）
+def load_sitemap_locs():
+    sm = read(os.path.join(DOCS, "sitemap.xml"))
+    locs = set()
+    if "<sitemapindex" in sm:
+        for su in re.findall(r"<loc>(.*?)</loc>", sm):
+            if not su.startswith(DOMAIN):
+                errors.append("sitemapindex 非本站 URL: " + su)
+                continue
+            fn = su[len(DOMAIN):].lstrip("/")
+            fp = os.path.join(DOCS, fn)
+            if not os.path.exists(fp):
+                errors.append("sitemap 分片缺失: " + su)
+                continue
+            for u in re.findall(r"<loc>(.*?)</loc>", read(fp)):
+                locs.add(u)
+    else:
+        for u in re.findall(r"<loc>(.*?)</loc>", sm):
+            locs.add(u)
+    return locs
+
+
+locs = load_sitemap_locs()
 for u in locs:
     if not u.startswith(DOMAIN):
         errors.append("sitemap 非本站 URL: " + u)
@@ -138,11 +158,28 @@ for name in ("robots.txt", "llms.txt", "llms-full.txt", "ai-index.json", "rss.xm
         errors.append("缺少或过小的索引文件: " + name)
 try:
     ai = json.load(open(os.path.join(DOCS, "ai-index.json"), encoding="utf-8"))
-    for pg in ai.get("pages", []):
+    ai_pages = list(ai.get("pages", []))
+    ai_shards = ai.get("shards", [])
+    for sh in ai_shards:
+        fp = os.path.join(DOCS, sh.get("file", ""))
+        if not os.path.exists(fp):
+            errors.append("ai-index 分片缺失: " + str(sh.get("file")))
+            continue
+        sub = json.load(open(fp, encoding="utf-8"))
+        if len(sub.get("pages", [])) != sh.get("count"):
+            warns.append("ai-index 分片条数不一致: " + str(sh.get("file")))
+        ai_pages += sub.get("pages", [])
+    if ai_shards and ai.get("total") and ai["total"] != len(ai_pages):
+        warns.append(f"ai-index total={ai.get('total')} 与分片合计 {len(ai_pages)} 不一致")
+    if len(ai_pages) < len(locs):
+        warns.append(f"ai-index 页面数 {len(ai_pages)} 少于 sitemap {len(locs)}")
+    for pg in ai_pages:
         u = pg["url"]
         p = u[len(DOMAIN):].lstrip("/")
         if p not in html_set:
             errors.append("ai-index 指向不存在的页面: " + u)
+            if len(errors) > 200:
+                break
     ll = read(os.path.join(DOCS, "llms.txt"))
     for u in re.findall(r"https://xiliu\.nhpwr\.com/[^\s）)]+\.html", ll):
         p = u[len(DOMAIN):].lstrip("/")

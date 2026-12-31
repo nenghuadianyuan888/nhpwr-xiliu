@@ -1,0 +1,30 @@
+{
+ "count": 20000,
+ "avg_chars": 1709.0,
+ "min_chars": 1373,
+ "max_chars": 2139,
+ "title_max": 50,
+ "title_min": 15,
+ "desc_min": 91,
+ "desc_max": 144,
+ "titles_unique": 20000,
+ "slugs_unique": 20000,
+ "descs_unique": 20000,
+ "jaccard_median": 0.21,
+ "jaccard_p90": 0.315,
+ "jaccard_max": 0.546,
+ "banned": {},
+ "kw_miss_title": 0,
+ "kw_miss_first": 0,
+ "by_cat": {
+  "采购与报价": 5600,
+  "选型指南": 5200,
+  "技术文章": 4000,
+  "维护与故障": 3200,
+  "行业应用": 2000
+ },
+ "note_ok": 20000,
+ "date": "2026-12-31",
+ "skipped": 0,
+ "elapse_s": 20.5
+}
