@@ -25,13 +25,17 @@ SEEDS = [
     "https://www.directorycritic.com/free-directory-list.html",
     "https://www.directorycritic.com/free-directory-list.html?sort=points&pg=2",
     "https://www.directorycritic.com/free-directory-list.html?sort=points&pg=3",
+    "https://www.directorycritic.com/free-directory-list.html?sort=points&pg=4",
+    "https://launchdirectories.com/free-web-directories",
+    "https://blog.ekaasha.com/directory-submission-sites/",
 ]
 SEED_LIMIT = 120          # 每个种子页最多取多少外链候选
 SKIP_HOST_RE = re.compile(
     r"(google|gstatic|facebook|twitter|x\.com|youtube|linkedin|instagram|yelp|foursquare|wikipedia|bing|"
     r"cloudflare|reddit|pinterest|tiktok|apple|amazon|directorycritic|github|wordpress\.org|godaddy|"
     r"namecheap|hostgator|bluehost|medium\.com|blogspot|doubleclick|sharethis|addthis|paypal|"
-    r"gravatar|w3\.org|schema\.org|twitter\.com|fb\.com|bit\.ly|goo\.gl)", re.I)
+    r"gravatar|w3\.org|schema\.org|twitter\.com|fb\.com|bit\.ly|goo\.gl|t\.me|wa\.me|ekaasha|"
+    r"wordpress\.com|whatsapp|telegram|linkedin|crunchbase|producthunt|startup|vimeo|tumblr)", re.I)
 URL_FIELD_RE = re.compile(r"^(url|website|web|site|site_?url|siteurl|domain|link|link_?url|homepage|web_?url|website_?url|your_?url)$", re.I)
 TITLE_FIELD_RE = re.compile(r"(title|headline|subject|listing_?title)$", re.I)
 NAME_FIELD_RE = re.compile(r"^(name|business_?name|company|company_?name|site_?name|sitename|your_?name|contact_?name)$", re.I)
