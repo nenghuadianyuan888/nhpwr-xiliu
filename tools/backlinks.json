@@ -55,5 +55,62 @@
    "LOGO": "https://",
    "GMAP": "https://"
   }
+ },
+ {
+  "name": "viesearch.com (auto)",
+  "type": "token",
+  "page": "https://viesearch.com/submit",
+  "post": "https://viesearch.com/submit",
+  "fields": {
+   "url": "$url",
+   "title": "$title",
+   "email": "$email",
+   "description": "$desc"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "morefunz.com (auto)",
+  "type": "token",
+  "page": "https://morefunz.com/submit-url",
+  "post": "https://morefunz.com/submit-url",
+  "fields": {
+   "site": "$url",
+   "siteurl": "$url",
+   "siteml": "",
+   "phone": "+86-531-68684888",
+   "name": "$name",
+   "email": "$email",
+   "cat1": "/business/",
+   "cat2": "",
+   "cat3": "",
+   "description": "$desc",
+   "address": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-Tech Zone, Jinan, Shandong, China",
+   "ext": "",
+   "mess": ""
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-01"
+ },
+ {
+  "name": "ChipJourney",
+  "type": "rich",
+  "page": "https://chipjourney.com/directory/submit/",
+  "post": "https://chipjourney.com/directory/submit/",
+  "fields": {
+   "website_company": "$name",
+   "url": "$url",
+   "title": "$title",
+   "category": "business-services",
+   "website_type": "business",
+   "pricing": "contact",
+   "access": "none",
+   "region": "Worldwide",
+   "description": "$desc"
+  },
+  "cooldown_days": 7
  }
 ]

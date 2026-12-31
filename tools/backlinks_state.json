@@ -1,1 +1,74 @@
-{}
+{
+ "rjcwild (TerraLink)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://rjcwild.xyz/add.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "Zearches": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://zearches.com/?status=error&code=turnstile_failed#submission-feedback",
+   "status": "error"
+  },
+  "ok_count": 0,
+  "try_count": 1,
+  "fails": 1
+ },
+ "Jayde (Free listing)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.jayde.com/landing.html",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "viesearch.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://viesearch.com/submit",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "morefunz.com (auto)": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://morefunz.com/submit-url",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 1,
+  "fails": 1
+ },
+ "ChipJourney": {
+  "last_date": "2027-01-01",
+  "last_result": {
+   "ok": false,
+   "code": 200,
+   "final": "https://chipjourney.com/directory/submit/",
+   "status": null
+  },
+  "ok_count": 0,
+  "try_count": 1,
+  "fails": 1
+ }
+}
