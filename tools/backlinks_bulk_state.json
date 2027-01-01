@@ -13,17 +13,17 @@
   "telegraph": 100,
   "graph": 100,
   "glanote": 20,
-  "dpaste": 179,
-  "envs": 179,
-  "paster": 178
+  "dpaste": 199,
+  "envs": 199,
+  "paster": 198
  },
  "rr": 5,
  "ptr": {
   "telegraph": 102,
   "graph": 101,
   "glanote": 22,
-  "dpaste": 179,
-  "envs": 180,
-  "paster": 178
+  "dpaste": 199,
+  "envs": 200,
+  "paster": 198
  }
 }
