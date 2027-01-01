@@ -49,20 +49,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PER_TARGET: ${{ github.event.inputs.per_target || '10000' }}
         run: |
-          NEED=$(python3 - <<'PY'
-import json, os
-from collections import Counter
-l = json.load(open('tools/backlinks_extra.json', encoding='utf-8'))
-r = json.load(open('tools/api_platforms.json', encoding='utf-8'))
-c = Counter(x.get('platform') for x in l)
-t = int(os.environ.get('PER_TARGET', '10000'))
-need = [k for k, v in r.items() if isinstance(v, dict) and not k.startswith('_') and v.get('enabled') and c.get(k, 0) < t]
-print(len(need))
-print('pending:', {k: c.get(k, 0) for k in need})
-PY
-)
-          echo "$NEED"
-          N=$(echo "$NEED" | head -1)
+          N=$(python3 tools/bulk_need.py | head -1)
+          python3 tools/bulk_need.py | tail -1
+          echo "pending platforms: $N"
           if [ "${N:-0}" -gt 0 ]; then
             curl -s -o /dev/null -w "dispatch http=%{http_code}\n" -X POST \
               -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
