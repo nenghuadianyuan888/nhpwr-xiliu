@@ -6,7 +6,7 @@
 - 状态（telegraph token / 平台冷却 / 计数）写 tools/backlinks_bulk_state.json
 用法: python3 tools/backlink_api_bulk.py --seconds 540 --max-pages 800 --target 10000
 """
-import argparse, html, json, os, random, re, sys, time
+import argparse, html, json, os, random, re, subprocess, sys, time
 
 import requests
 
@@ -245,6 +245,28 @@ def autoverify(name, reg, state, pool):
     print('[verify] %s -> ENABLED %s' % (name, url), flush=True)
 
 
+def git_sync(total):
+    """长跑检查点：把台账/状态/注册表提交并推回 main（失败不影响发布）。"""
+    try:
+        subprocess.run(['git', 'config', 'user.name', 'nh-bot'], cwd=ROOT, timeout=20)
+        subprocess.run(['git', 'config', 'user.email', 'bot@nhpwr.com'], cwd=ROOT, timeout=20)
+        files = ['tools/backlinks_extra.json', 'tools/backlinks_bulk_state.json', 'tools/api_platforms.json']
+        subprocess.run(['git', 'add'] + files, cwd=ROOT, timeout=60)
+        if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=ROOT).returncode == 0:
+            return
+        subprocess.run(['git', 'commit', '-q', '-m', 'api backlinks bulk %s total=%d' % (time.strftime('%FT%TZ', time.gmtime()), total)], cwd=ROOT, timeout=60)
+        for _ in range(3):
+            subprocess.run(['git', 'pull', '-q', '--rebase', '--autostash', 'origin', 'main'], cwd=ROOT, timeout=90)
+            p = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:main'], cwd=ROOT, timeout=90)
+            if p.returncode == 0:
+                print('[git] checkpoint pushed total=%d' % total, flush=True)
+                return
+            time.sleep(5)
+        print('[git] push failed total=%d' % total, flush=True)
+    except Exception as e:
+        print('[git] sync err %s' % str(e)[:80], flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--seconds', type=int, default=540)
@@ -345,6 +367,10 @@ def main():
             save_json(LEDGER, ledger)
             save_json(STATE_F, state)
             dirty = 0
+        if made % 150 == 0:
+            save_json(LEDGER, ledger)
+            save_json(STATE_F, state)
+            git_sync(len(ledger))
         time.sleep(float(r.get('interval', 2.0)))
     save_json(LEDGER, ledger)
     save_json(STATE_F, state)
