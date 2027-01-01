@@ -99,6 +99,28 @@ for u in picked:
                 print('ERR envs', r.status_code, r.text[:120], flush=True)
                 time.sleep(3)
                 continue
+        elif plat == 'glanote':
+            # glanote.com：POST JSON {title, content(markdown)}，每 IP 每小时约 10 篇
+            md = '\n\n'.join([
+                desc,
+                '围绕「%s」，本文从工程选型、系统配置与现场维护三个角度梳理，便于应急照明、通信中继、消防救援、电力巡检与安防值守等场景的工程师判断地面系留电源与机载电源的配套关系。' % title,
+                '济南能华机电提供地面系留电源 DC 0–2000V（800V/1000V/1500V/2000V，5–60kW）与机载 DC-DC 电源 DC 0–1000V（3–40kW），支持恒压恒流、RS485/CAN/以太网监控与并机扩容；具体参数以项目技术协议、研发确认书与出厂检验报告为准。',
+                '原文：[%s](%s)' % (title, u),
+                '产品中心：[系留电源产品中心](%s/product.html) ｜ 官网：[济南能华机电系留无人机电源](%s/)' % (BASE, BASE),
+                '作者：Jinan Nenghua Electromechanical Equipment Co., Ltd.  日期：%s' % time.strftime('%Y-%m-%d'),
+            ])
+            r = S.post('https://glanote.com/api/articles', json={'title': title[:120], 'content': md}, timeout=40)
+            if r.status_code not in (200, 201):
+                print('ERR glanote', r.status_code, r.text[:150], flush=True)
+                if r.status_code == 429:
+                    print('glanote rate-limited, stop', flush=True)
+                    break
+                time.sleep(3)
+                continue
+            url = r.json().get('url') or ''
+            if not url.startswith('http'):
+                print('ERR glanote no url', r.text[:150], flush=True)
+                continue
         else:
             print('unknown platform', plat)
             sys.exit(1)
