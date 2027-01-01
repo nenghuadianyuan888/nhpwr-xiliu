@@ -1,0 +1,27 @@
+{
+ "tokens": {
+  "telegraph": "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c",
+  "graph": "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c"
+ },
+ "cooldown": {
+  "paster": 0,
+  "glanote": 1798772410.3222806
+ },
+ "counts": {
+  "telegraph": 30,
+  "graph": 29,
+  "glanote": 10,
+  "dpaste": 29,
+  "envs": 29,
+  "paster": 29
+ },
+ "rr": 1,
+ "ptr": {
+  "telegraph": 31,
+  "graph": 29,
+  "glanote": 11,
+  "dpaste": 29,
+  "envs": 29,
+  "paster": 29
+ }
+}

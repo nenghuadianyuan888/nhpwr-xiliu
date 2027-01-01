@@ -1,12 +1,67 @@
 {
  "_note": "API 外链平台注册表。verified=null 的候选在 worker 首次运行时自动验证（试发+索引性检查），通过则 enabled=true。",
- "telegraph": {"enabled": true, "verified": true, "driver": "telegraph_proto", "api": "https://api.telegra.ph", "interval": 1.2},
- "graph": {"enabled": true, "verified": true, "driver": "telegraph_proto", "api": "https://api.graph.org", "interval": 1.2},
- "glanote": {"enabled": true, "verified": true, "driver": "glanote_json", "api": "https://glanote.com/api/articles", "interval": 1.2},
- "dpaste": {"enabled": true, "verified": true, "driver": "form_dpaste", "api": "https://dpaste.com/api/v2/", "interval": 2.0},
- "envs": {"enabled": true, "verified": true, "driver": "multipart_file", "api": "https://envs.sh", "interval": 2.0},
- "paster": {"enabled": null, "verified": null, "driver": "text_post", "api": "https://paste.rs/", "interval": 2.0},
- "sharenotes": {"enabled": null, "verified": null, "driver": "sharenotes_json", "api": "https://sharenotes.dev/api/v1/notes?format=url", "interval": 3.0},
- "rentry": {"enabled": false, "verified": true, "driver": "skip", "api": "https://rentry.co/api/new", "reason": "page meta robots noindex"},
- "writeas": {"enabled": false, "verified": true, "driver": "skip", "api": "https://write.as/api/posts", "reason": "contentisblocked"}
+ "telegraph": {
+  "enabled": true,
+  "verified": true,
+  "driver": "telegraph_proto",
+  "api": "https://api.telegra.ph",
+  "interval": 1.2
+ },
+ "graph": {
+  "enabled": true,
+  "verified": true,
+  "driver": "telegraph_proto",
+  "api": "https://api.graph.org",
+  "interval": 1.2
+ },
+ "glanote": {
+  "enabled": true,
+  "verified": true,
+  "driver": "glanote_json",
+  "api": "https://glanote.com/api/articles",
+  "interval": 1.2
+ },
+ "dpaste": {
+  "enabled": true,
+  "verified": true,
+  "driver": "form_dpaste",
+  "api": "https://dpaste.com/api/v2/",
+  "interval": 2.0
+ },
+ "envs": {
+  "enabled": true,
+  "verified": true,
+  "driver": "multipart_file",
+  "api": "https://envs.sh",
+  "interval": 2.0
+ },
+ "paster": {
+  "enabled": true,
+  "verified": true,
+  "driver": "text_post",
+  "api": "https://paste.rs/",
+  "interval": 2.0
+ },
+ "sharenotes": {
+  "enabled": false,
+  "verified": true,
+  "driver": "sharenotes_json",
+  "api": "https://sharenotes.dev/api/v1/notes?format=url",
+  "interval": 3.0,
+  "reason": "test page unusable https://sharenotes.dev/safe-possum"
+ },
+ "rentry": {
+  "enabled": false,
+  "verified": true,
+  "driver": "skip",
+  "api": "https://rentry.co/api/new",
+  "reason": "page meta robots noindex"
+ },
+ "writeas": {
+  "enabled": false,
+  "verified": true,
+  "driver": "skip",
+  "api": "https://write.as/api/posts",
+  "reason": "contentisblocked"
+ }
 }
