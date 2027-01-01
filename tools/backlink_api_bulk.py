@@ -21,7 +21,7 @@ REG_F = os.path.join(ROOT, 'tools', 'api_platforms.json')
 BASE = 'https://xiliu.nhpwr.com'
 AUTHOR = 'Jinan Nenghua Electromechanical Equipment Co., Ltd.'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
-MAX_TOKENS = 6          # 每个 telegraph 协议平台最多自动开多少个账号 token
+MAX_TOKENS = 8          # 每个 telegraph 协议平台最多自动开多少个账号 token
 LOCK = threading.RLock()
 
 
@@ -439,7 +439,7 @@ def main():
     ap.add_argument('--seconds', type=int, default=540)
     ap.add_argument('--max-pages', type=int, default=10000000)
     ap.add_argument('--per-target', type=int, default=10000)
-    ap.add_argument('--checkpoint', type=int, default=300, help='seconds between git checkpoints')
+    ap.add_argument('--checkpoint', type=int, default=900, help='seconds between git checkpoints')
     a = ap.parse_args()
 
     ctx = Ctx(a.per_target, time.time() + a.seconds, a.max_pages)
