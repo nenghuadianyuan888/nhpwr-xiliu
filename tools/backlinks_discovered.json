@@ -10700,6 +10700,149 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "https://www.listyourproject.com/"
+  },
+  "saassoftware.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saassoftware.org/submit/"
+  },
+  "aitoolfinder.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://aitoolfinder.org/submit"
+  },
+  "vinggle.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 429: Too Many Requests"
+  },
+  "stunlist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://stunlist.com/submit"
+  },
+  "hypestar.org": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hypestar.org/submit"
+  },
+  "techtools.cz": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://techtools.cz/"
+  },
+  "brofindai.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://brofindai.com/"
+  },
+  "appgeolist.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.appgeolist.com/submit.html"
+  },
+  "launchamp.eu": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launchamp.eu/login?next=%2Fdashboard%3Fview%3Dtool"
+  },
+  "saasrove.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://saasrove.com/submit"
+  },
+  "hx-std.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://hx-std.com/submit"
+  },
+  "aibookmarks.net": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://aibookmarks.net/submit"
+  },
+  "b2saas.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://b2saas.com/"
+  },
+  "toolsbot.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://toolsbot.com/"
+  },
+  "conversiongems.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.conversiongems.com/submit-your-tool"
+  },
+  "clawsites.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.clawsites.com/submit"
+  },
+  "founderkit.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_home",
+   "home": "https://founderkit.com/"
+  },
+  "withai.top": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://withai.top/submit"
+  },
+  "endors.me": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://endors.me/"
+  },
+  "ilirhunt.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://ilirhunt.com/submit"
+  },
+  "qiklaunch.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://www.qiklaunch.com/login"
+  },
+  "outrank.co.in": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.outrank.co.in/"
+  },
+  "launchef.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://launchef.com/"
+  },
+  "toolscase.com": {
+   "date": "2027-01-01",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://toolscase.com/"
   }
  }
 }

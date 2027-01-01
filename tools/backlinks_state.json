@@ -147,11 +147,11 @@
   "last_date": "2027-01-01",
   "last_result": {
    "ok": false,
-   "error": "GET HTTP Error 503: Service Unavailable"
+   "error": "HTTP 400 {\"error\":\"Invalid JSON\"}"
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "pithmark.com (auto)": {
   "last_date": "2027-01-01",
@@ -162,8 +162,8 @@
    "status": null
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
  },
  "somarkit.com (auto)": {
   "last_date": "2027-01-01",
@@ -220,7 +220,7 @@
    "error": "HTTP 405 <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <link "
   },
   "ok_count": 0,
-  "try_count": 1,
-  "fails": 1
+  "try_count": 2,
+  "fails": 2
  }
 }
