@@ -1,24 +1,25 @@
 name: api-backlinks-bulk
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       seconds:
-        description: "run seconds"
-        default: "540"
+        description: "run seconds (max ~5.5h due to job limit)"
+        default: "19800"
       max_pages:
         description: "max pages this run"
-        default: "800"
+        default: "20000"
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: api-backlinks-bulk
   cancel-in-progress: false
 jobs:
   bulk:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,8 +28,9 @@ jobs:
       - name: Install deps
         run: pip install -q requests
       - name: Publish API backlinks (bulk)
-        run: python3 tools/backlink_api_bulk.py --seconds ${{ github.event.inputs.seconds || 540 }} --max-pages ${{ github.event.inputs.max_pages || 800 }} --target 10000
+        run: python3 tools/backlink_api_bulk.py --seconds ${{ github.event.inputs.seconds || 19800 }} --max-pages ${{ github.event.inputs.max_pages || 20000 }} --target 10000
       - name: Commit ledger and state
+        if: always()
         run: |
           git config user.name nh-bot
           git config user.email bot@nhpwr.com
@@ -40,4 +42,17 @@ jobs:
               git pull --rebase origin main && git push origin HEAD:main && break
               sleep 6
             done
+          fi
+      - name: Re-dispatch next run while below target
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TOTAL=$(python3 -c "import json;print(len(json.load(open('tools/backlinks_extra.json'))))")
+          echo "ledger total=${TOTAL} target=10000"
+          if [ "$TOTAL" -lt 10000 ]; then
+            curl -s -o /dev/null -w "dispatch http=%{http_code}\n" -X POST \
+              -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/api-backlinks-bulk.yml/dispatches" \
+              -d '{"ref":"main","inputs":{"seconds":"19800","max_pages":"20000"}}'
           fi
