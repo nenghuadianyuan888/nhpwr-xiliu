@@ -22,8 +22,9 @@
   "telegraph": 102,
   "graph": 101,
   "glanote": 22,
-  "dpaste": 199,
-  "envs": 200,
-  "paster": 198
- }
+  "dpaste": 205,
+  "envs": 216,
+  "paster": 202
+ },
+ "token_cd": {}
 }

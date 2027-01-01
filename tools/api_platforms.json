@@ -19,28 +19,28 @@
   "verified": true,
   "driver": "glanote_json",
   "api": "https://glanote.com/api/articles",
-  "interval": 1.2
+  "interval": 1.0
  },
  "dpaste": {
   "enabled": true,
   "verified": true,
   "driver": "form_dpaste",
   "api": "https://dpaste.com/api/v2/",
-  "interval": 2.0
+  "interval": 1.0
  },
  "envs": {
   "enabled": true,
   "verified": true,
   "driver": "multipart_file",
   "api": "https://envs.sh",
-  "interval": 2.0
+  "interval": 1.0
  },
  "paster": {
   "enabled": true,
   "verified": true,
   "driver": "text_post",
   "api": "https://paste.rs/",
-  "interval": 2.0
+  "interval": 1.0
  },
  "sharenotes": {
   "enabled": false,
