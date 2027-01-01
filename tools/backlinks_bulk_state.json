@@ -1,10 +1,14 @@
 {
  "tokens": {
-  "telegraph": "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c",
-  "graph": "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c"
+  "telegraph": [
+   "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c"
+  ],
+  "graph": [
+   "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c"
+  ]
  },
  "cooldown": {
-  "paster": 0,
+  "paster": 1798773465.3035152,
   "glanote": 1798776010.2481751,
   "telegraph": 1798773383.4509227,
   "graph": 1798773385.6122696
@@ -19,12 +23,15 @@
  },
  "rr": 5,
  "ptr": {
-  "telegraph": 102,
-  "graph": 101,
+  "telegraph": 132,
+  "graph": 129,
   "glanote": 22,
-  "dpaste": 205,
-  "envs": 216,
-  "paster": 202
+  "dpaste": 361,
+  "envs": 483,
+  "paster": 240
  },
- "token_cd": {}
+ "token_cd": {
+  "telegraph": {},
+  "graph": {}
+ }
 }
