@@ -2,18 +2,32 @@
  "published": [
   "auto-06aa9a2d52",
   "auto-20802dab7b",
+  "auto-4998082785",
+  "auto-4eb5c4a5b7",
+  "auto-582f976da5",
   "auto-587ab8709e",
+  "auto-590a6408c0",
   "auto-5f7b085059",
   "auto-5f849374a9",
   "auto-67d2067a49",
+  "auto-6a8ce01260",
+  "auto-6d47e10723",
   "auto-72edb043bd",
+  "auto-77427f6564",
+  "auto-85408237d3",
   "auto-94ab62fd8c",
   "auto-ba71d0af6e",
-  "auto-f01e09d85e"
+  "auto-dd9f48c5f4",
+  "auto-f01e09d85e",
+  "auto-f83147cf70"
  ],
  "dates": [
   {
    "date": "2026-12-31",
+   "count": 10
+  },
+  {
+   "date": "2027-01-01",
    "count": 10
   }
  ]
