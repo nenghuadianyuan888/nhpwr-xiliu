@@ -1,14 +1,18 @@
 {
  "tokens": {
   "telegraph": [
-   "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c"
+   "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c",
+   "d99c3687caef5bb6a1cce3ac5f8ca44cb1a1ee603537ff978474cd83a69f",
+   "a1f15a94d316e08eb83558385f8bb53b34b817dba137e1bf89fcdd1d5bc7"
   ],
   "graph": [
-   "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c"
+   "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c",
+   "23e60c842d50cf324673772a7e9c0ce8244651f4b316306e496c5d311e53",
+   "26b779fd0b9e8bb060bd3304b56edc1ff6609fb09ddd67939e6bbb31eb2c"
   ]
  },
  "cooldown": {
-  "paster": 1798773465.3035152,
+  "paster": 1798773785.7691739,
   "glanote": 1798776010.2481751,
   "telegraph": 1798773383.4509227,
   "graph": 1798773385.6122696
@@ -23,15 +27,21 @@
  },
  "rr": 5,
  "ptr": {
-  "telegraph": 132,
-  "graph": 129,
+  "telegraph": 338,
+  "graph": 337,
   "glanote": 22,
-  "dpaste": 361,
-  "envs": 483,
-  "paster": 240
+  "dpaste": 528,
+  "envs": 750,
+  "paster": 276
  },
  "token_cd": {
-  "telegraph": {},
-  "graph": {}
+  "telegraph": {
+   "6945cdaf066db6d16d59935acb6eb2a8186d6c9a1784c79714c8abbe118c": 1798777003.9723494,
+   "d99c3687caef5bb6a1cce3ac5f8ca44cb1a1ee603537ff978474cd83a69f": 1798777152.9931552
+  },
+  "graph": {
+   "0e05e91c51ea571b3ade7292ecc1d1a1e03aeb7bdfa3c6b78515fba8f40c": 1798777005.1193898,
+   "23e60c842d50cf324673772a7e9c0ce8244651f4b316306e496c5d311e53": 1798777154.1859665
+  }
  }
 }
