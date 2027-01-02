@@ -1,46 +1,53 @@
 {
- "_note": "API 外链平台注册表。verified=null 的候选在 worker 首次运行时自动验证（试发+索引性检查），通过则 enabled=true。",
+ "_note": "API 外链平台注册表。verified=null 的候选在 worker 首次运行时自动验证（试发+索引性检查），通过则 enabled=true。target=该平台累计目标条数（缺省用 PER_TARGET）；chase=false 表示不单独为它续跑（仅在其它平台运行时顺带发布）。",
  "telegraph": {
   "enabled": true,
   "verified": true,
   "driver": "telegraph_proto",
   "api": "https://api.telegra.ph",
-  "interval": 1.2
+  "interval": 1.2,
+  "target": 20000
  },
  "graph": {
   "enabled": true,
   "verified": true,
   "driver": "telegraph_proto",
   "api": "https://api.graph.org",
-  "interval": 1.2
+  "interval": 1.2,
+  "target": 20000
  },
  "glanote": {
   "enabled": true,
   "verified": true,
   "driver": "glanote_json",
   "api": "https://glanote.com/api/articles",
-  "interval": 1.0
+  "interval": 1.0,
+  "target": 10000,
+  "chase": false
  },
  "dpaste": {
   "enabled": true,
   "verified": true,
   "driver": "form_dpaste",
   "api": "https://dpaste.com/api/v2/",
-  "interval": 1.0
+  "interval": 1.0,
+  "target": 20000
  },
  "envs": {
   "enabled": true,
   "verified": true,
   "driver": "multipart_file",
   "api": "https://envs.sh",
-  "interval": 1.0
+  "interval": 1.0,
+  "target": 20000
  },
  "paster": {
   "enabled": true,
   "verified": true,
   "driver": "text_post",
   "api": "https://paste.rs/",
-  "interval": 1.0
+  "interval": 1.0,
+  "target": 20000
  },
  "sharenotes": {
   "enabled": false,
