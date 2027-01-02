@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """xiliu.nhpwr.com API 外链批量发布 worker（GitHub Actions 运行，断点续跑）。
 
-目标：每个「已启用」平台各发布 PER_TARGET（默认 10000）条带本站回链的页面。
+目标：每个「已启用」平台各发布 target（注册表优先级高于 --per-target，缺省 10000）条带本站回链的页面。
 - 平台注册表 tools/api_platforms.json（verified=null 的候选先自动试发 + 索引性检查）
 - 台账 tools/backlinks_extra.json（(platform, note) 去重，同一平台不重复同一篇文章）
 - 状态 tools/backlinks_bulk_state.json（telegraph 类 token 池 / 冷却 / 计数 / 指针）
@@ -242,6 +242,9 @@ class Ctx:
         self.plats = [k for k, v in self.reg.items() if isinstance(v, dict) and not k.startswith('_') and v.get('enabled')
                       and (v.get('driver') == 'telegraph_proto' or v.get('driver') in DRIVERS)]
 
+    def target(self, pname):
+        return int(self.reg.get(pname, {}).get('target') or self.per_target)
+
     def next_article(self, pname):
         usedp = self.used.setdefault(pname, set())
         i = self.state['ptr'].get(pname, 0)
@@ -271,7 +274,7 @@ class Ctx:
             self.dirty += 1
             n = self.counts[pname]
             tot = len(self.ledger)
-        print('OK[%s %d/%d] %s (ledger %d)' % (pname, n, self.per_target, url, tot), flush=True)
+        print('OK[%s %d/%d] %s (ledger %d)' % (pname, n, self.target(pname), url, tot), flush=True)
         self.flush()
 
 
@@ -361,7 +364,7 @@ def platform_thread(ctx, name, reg, stats):
     consecutive_fail = 0
     while time.time() < ctx.deadline:
         with ctx.lock:
-            if ctx.counts[name] >= ctx.per_target:
+            if ctx.counts[name] >= ctx.target(name):
                 print('[done] %s reached %d' % (name, ctx.counts[name]), flush=True)
                 return
             if ctx.run_made >= ctx.max_pages:
@@ -459,10 +462,11 @@ def main():
     print('enabled:', ctx.plats, flush=True)
     print('counts:', dict(ctx.counts), 'ledger:', len(ctx.ledger), 'per_target:', a.per_target, flush=True)
 
-    pending = [p for p in ctx.plats if ctx.counts[p] < a.per_target]
+    pending = [p for p in ctx.plats if ctx.counts[p] < ctx.target(p)]
     if not pending:
         print('all platforms reached target', flush=True)
         return
+    print('targets:', {p: ctx.target(p) for p in pending}, flush=True)
 
     threads, stats = [], {}
     for name in pending:
