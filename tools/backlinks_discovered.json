@@ -10843,6 +10843,144 @@
    "status": "rejected",
    "reason": "no_submit_form",
    "home": "https://toolscase.com/"
+  },
+  "abstractdirectory.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 403: Forbidden"
+  },
+  "dirwell.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://dirwell.com/"
+  },
+  "homepageseek.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://homepageseek.com/policies.htm"
+  },
+  "theredtree.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://theredtree.com/submit.php"
+  },
+  "hitwebdirectory.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://www.hitwebdirectory.com/submit.php"
+  },
+  "urlcastle.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "linkdirectorylistings.org": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://linkdirectorylistings.org/submit-site/"
+  },
+  "intelseek.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://intelseek.com/"
+  },
+  "freetoprankdirectory.com": {
+   "date": "2027-01-02",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.freetoprankdirectory.com/submit.php",
+   "home": "https://www.freetoprankdirectory.com/",
+   "type": "simple"
+  },
+  "directoryfire.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://directoryfire.com/df/submit"
+  },
+  "every-ai.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "captcha_submit",
+   "submit": "https://every-ai.com/submit"
+  },
+  "website-services.biz": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://q8three.com/"
+  },
+  "falcoscan.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://falcoscan.com/submit"
+  },
+  "bahiacar.com": {
+   "date": "2027-01-02",
+   "status": "queued",
+   "reason": "ok",
+   "submit": "https://www.bahiacar.com/submit_url.php",
+   "home": "https://www.bahiacar.com/",
+   "type": "simple"
+  },
+  "globaldirectorylisting.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://globaldirectorylisting.com/"
+  },
+  "hotvsnot.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://hotvsnot.com/"
+  },
+  "app.submitator.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://app.submitator.com/welcome"
+  },
+  "launcholio.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_post_form",
+   "submit": "https://launcholio.com/submit"
+  },
+  "thedailyworkflow.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://thedailyworkflow.com/"
+  },
+  "pr8directory.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "unreachable:<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "craigslistdir.org": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "unreachable:HTTP Error 508: Loop Detected"
+  },
+  "godirectory.org": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "http://godirectory.org/"
+  },
+  "freedirectorysubmit.com": {
+   "date": "2027-01-02",
+   "status": "rejected",
+   "reason": "no_submit_form",
+   "home": "https://www.freedirectorysubmit.com/"
   }
  }
 }

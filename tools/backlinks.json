@@ -354,5 +354,44 @@
   "cooldown_days": 7,
   "auto": true,
   "added": "2027-01-01"
+ },
+ {
+  "name": "freetoprankdirectory.com (auto)",
+  "type": "simple",
+  "page": "https://www.freetoprankdirectory.com/submit.php",
+  "post": "https://www.freetoprankdirectory.com/submit.php",
+  "fields": {
+   "TITLE": "$title",
+   "URL": "$url",
+   "DESCRIPTION_limit": "$desc",
+   "META_KEYWORDS": "",
+   "META_DESCRIPTION_limit": "$desc",
+   "OWNER_NAME": "",
+   "OWNER_EMAIL": "$email",
+   "RECPR_URL": "",
+   "DESCRIPTION": "$desc",
+   "META_DESCRIPTION": "$desc",
+   "RECPR_TEXT": "$desc",
+   "CATEGORY_ID": "420"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-02"
+ },
+ {
+  "name": "bahiacar.com (auto)",
+  "type": "simple",
+  "page": "https://www.bahiacar.com/submit_url.php",
+  "post": "https://www.bahiacar.com/submit_url.php",
+  "fields": {
+   "url": "$url",
+   "email": "$email",
+   "title": "$title",
+   "keywords": "",
+   "description": "$desc"
+  },
+  "cooldown_days": 7,
+  "auto": true,
+  "added": "2027-01-02"
  }
 ]

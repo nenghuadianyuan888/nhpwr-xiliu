@@ -1,14 +1,14 @@
 {
  "rjcwild (TerraLink)": {
-  "last_date": "2027-01-01",
+  "last_date": "2027-01-02",
   "last_result": {
    "ok": true,
    "code": 200,
    "final": "https://rjcwild.xyz/add.php",
    "status": null
   },
-  "ok_count": 1,
-  "try_count": 1,
+  "ok_count": 2,
+  "try_count": 2,
   "fails": 0
  },
  "Zearches": {
@@ -214,13 +214,37 @@
   "fails": 0
  },
  "aitools.xyz (auto)": {
-  "last_date": "2027-01-01",
+  "last_date": "2027-01-02",
   "last_result": {
    "ok": false,
    "error": "HTTP 405 <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <link "
   },
   "ok_count": 0,
-  "try_count": 2,
-  "fails": 2
+  "try_count": 3,
+  "fails": 3
+ },
+ "freetoprankdirectory.com (auto)": {
+  "last_date": "2027-01-02",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.freetoprankdirectory.com/submit.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
+ },
+ "bahiacar.com (auto)": {
+  "last_date": "2027-01-02",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.bahiacar.com/submit_url.php",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1,
+  "fails": 0
  }
 }
