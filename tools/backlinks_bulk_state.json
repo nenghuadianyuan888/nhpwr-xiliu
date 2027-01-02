@@ -22,11 +22,11 @@
   ]
  },
  "cooldown": {
-  "paster": 1798847158.1206653,
-  "glanote": 1798847463.151578,
+  "paster": 1798847638.794348,
+  "glanote": 1798848063.4772713,
   "telegraph": 1798773383.4509227,
   "graph": 1798773385.6122696,
-  "dpaste": 1798847205.8461616
+  "dpaste": 1798848112.5248358
  },
  "counts": {
   "telegraph": 100,
@@ -40,10 +40,10 @@
  "ptr": {
   "telegraph": 13717,
   "graph": 15141,
-  "glanote": 161,
-  "dpaste": 10923,
+  "glanote": 170,
+  "dpaste": 10943,
   "envs": 10057,
-  "paster": 11537
+  "paster": 11740
  },
  "token_cd": {
   "telegraph": {
